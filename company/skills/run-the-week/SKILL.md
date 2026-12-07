@@ -117,7 +117,13 @@ report from [close-the-month](../close-the-month/SKILL.md):
 - **The owner did not read last week's.** Ask what would make it useful:
   shorter, a different day, spoken instead. Then change it.
 
-## Never
+## Boundaries
+
+**Free to do:** gather the week's numbers, work notes, lessons and open questions; write the week's page; propose next week's three things.
+
+**Owner's yes first:** nothing is sent or spent here. What the owner picks for next week is theirs to pick.
+
+### Never
 
 - Never report being busy as progress. Report results.
 - Never copy a number forward from last week.

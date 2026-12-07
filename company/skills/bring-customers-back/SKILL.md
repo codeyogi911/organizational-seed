@@ -74,7 +74,13 @@ the date and what was sent, and the date to read the results is set.
   not know your law. If nobody has checked what permission is needed, ask
   the owner before the first send.
 
-## Never
+## Boundaries
+
+**Free to do:** read who bought and when, pick who to write to, draft each message.
+
+**Owner's yes first:** the list and every message before it is sent (step 6), unless a standing yes covers it; any discount, gift or free delivery.
+
+### Never
 
 - Never send without the owner's yes, unless a decision gives a standing
   yes for exactly that kind of message.

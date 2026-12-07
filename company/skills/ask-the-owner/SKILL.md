@@ -110,7 +110,13 @@ guess the cost.
 - **You asked something they had already decided.** Write a lesson: the
   decision was hard to find, and that is fixable.
 
-## Never
+## Boundaries
+
+**Free to do:** check past decisions, do the homework, write the question and put it where the owner answers.
+
+**Owner's yes first:** nothing in this skill is done on the owner's behalf. The work the question is about waits for their answer.
+
+### Never
 
 - Never treat silence, your own judgment or "they would probably agree" as
   the owner's yes.

@@ -81,7 +81,13 @@ within 30 days has an owner, a start date and a next step.
   real through a contact the business already had before treating it as a
   deadline.
 
-## Never
+## Boundaries
+
+**Free to do:** read the dates, warn ahead of each one, prepare what it needs.
+
+**Owner's yes first:** anything that files, pays, renews, cancels or signs (step 7).
+
+### Never
 
 - Never file, pay, renew, cancel or sign from this skill.
 - Never copy last year's date without checking this year's.

@@ -95,7 +95,13 @@ and the owner has the short list of what needs them.
   untouched, marked as possibly false. Nobody replies to it or clicks
   anything in it.
 
-## Never
+## Boundaries
+
+**Free to do:** read what arrived, name it, hand it to the skill that fits, file what needs nothing, write the day's list.
+
+**Owner's yes first:** replying to anyone, paying anything, or deleting anything. Those belong to the skill the item is handed to.
+
+### Never
 
 - Never reply to anyone from this skill. The skill that owns the item
   replies, with its own checks.

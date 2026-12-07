@@ -89,7 +89,13 @@ first-week plan is written; or the owner has decided not to hire.
   notice). This skill does not know your law. Write the question for the
   owner's adviser.
 
-## Never
+## Boundaries
+
+**Free to do:** draft the requirements and the post, read applications against the written requirements, draft replies and the first-week plan.
+
+**Owner's yes first:** the requirements and the post (step 4); every invitation, decline and offer before it is sent; the first-week plan. The owner chooses who is hired.
+
+### Never
 
 - Never score or mention anything not on the requirements list: age,
   gender, name, photo, address, accent, family, health, gaps in work.

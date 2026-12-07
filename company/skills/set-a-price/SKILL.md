@@ -87,7 +87,13 @@ A discount is a price. Test it against the floor before proposing it:
   stock. That is theirs to choose. Record it as a decision with the amount
   per sale and the end date.
 
-## Never
+## Boundaries
+
+**Free to do:** work out the cost, read what others charge, draft the price and its reason.
+
+**Owner's yes first:** a new price, a changed price and every discount (step 6).
+
+### Never
 
 - Never publish or quote a price, or offer a discount, without the owner's
   yes.

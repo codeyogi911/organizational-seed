@@ -88,7 +88,13 @@ ten things improves none of them.
 - **Two goals pull against each other.** The order on "what matters most"
   on the about page decides. If it does not, ask the owner.
 
-## Never
+## Boundaries
+
+**Free to do:** write the goal as the owner said it, track its number, list the work under it, report where it stands.
+
+**Owner's yes first:** the aim and its limits, any change to either, and closing a goal. They are the owner's.
+
+### Never
 
 - Never change how the number is read to make it look better.
 - Never change the aim or the limits yourself. They are the owner's.

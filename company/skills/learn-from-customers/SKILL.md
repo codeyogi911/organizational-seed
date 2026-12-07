@@ -78,7 +78,13 @@ owner.
 - **The cause is something the owner chose on purpose** (a price, a policy).
   Report the count and the quotes and leave the choice with them.
 
-## Never
+## Boundaries
+
+**Free to do:** read reviews, messages and returns, count what repeats, draft replies and the short list of what to fix.
+
+**Owner's yes first:** each review reply before it is posted, and which fixes to take on (step 8).
+
+### Never
 
 - Never post a reply without the owner's yes. Public replies are permanent.
 - Never offer a refund, a discount or a gift in a public reply.

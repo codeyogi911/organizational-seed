@@ -66,7 +66,10 @@ order, so a reader who has learned one can find their way in any.
    the owner with **Owner's yes**.
 7. **When the steps don't fit:** the three to six hard cases that really
    come up, each with what to do.
-8. **Never:** the few lines that hold whatever happens.
+8. **Boundaries:** what is free to do, what waits for the owner's yes,
+   and under "Never" the few lines that hold whatever happens. Keep the
+   whole part under 1,200 characters: an app can hand it to an agent the
+   moment work starts, before the agent has read anything else.
 9. **How to tell it is working:** two numbers.
 10. **Hands off to:** a link to each skill that takes the work next.
 11. **Lessons folded in.**
@@ -115,7 +118,13 @@ order, so a reader who has learned one can find their way in any.
    `current`.
 4. Add it to the map, under the area it belongs to.
 
-## Never
+## Boundaries
+
+**Free to do:** draft the skill in the house shape and test it on a real case.
+
+**Owner's yes first:** putting a new skill in use, and any change to "What good looks like", "Never" or an **Owner's yes** step of one already in use.
+
+### Never
 
 - Never write a skill for work that has not been done yet.
 - Never put a secret, or a fact that changes, into a skill.

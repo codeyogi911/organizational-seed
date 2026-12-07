@@ -97,7 +97,13 @@ off than one that half-runs fifteen.
 - **Several routines fall on one day and one person.** Spread them. A
   Monday with eight routines means Friday's work is done badly.
 
-## Never
+## Boundaries
+
+**Free to do:** run each routine when it is due, write down the result, say when one was missed.
+
+**Owner's yes first:** adding a routine, changing how often it runs, or dropping one; any routine that sends, pays or publishes on a schedule.
+
+### Never
 
 - Never skip a run in silence.
 - Never mark a run done because it usually finds nothing.

@@ -81,7 +81,13 @@ made and checked, and each change is written down with its date.
 - **The owner wants to spend more on a campaign that is losing money.**
   Show the loss per sale in money, once, and then follow their decision.
 
-## Never
+## Boundaries
+
+**Free to do:** read the numbers, compare them with the target, draft each change.
+
+**Owner's yes first:** each change, one by one, with a fresh yes for that change: budgets, pauses, restarts, new ads and new audiences (step 6). Spending never passes the owner's limit.
+
+### Never
 
 - Never change a budget, an ad or an audience without a fresh yes for that
   change.

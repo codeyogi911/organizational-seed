@@ -103,7 +103,13 @@ while something of yours is waiting on an answer you could chase.
 - **It is a two-minute answer to a question.** No task is needed. If the
   same question comes a second time, it is knowledge: write it down.
 
-## Never
+## Boundaries
+
+**Free to do:** open the work, read the skill, do the steps, write the work note.
+
+**Owner's yes first:** whatever the skill you are following marks **Owner's yes**. This skill adds no permission of its own.
+
+### Never
 
 - Never work on something with no task. If it is worth doing, it is worth
   one line.

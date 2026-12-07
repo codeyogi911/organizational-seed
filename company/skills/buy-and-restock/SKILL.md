@@ -84,7 +84,13 @@ and stock is updated.
   [deliver-an-order](../deliver-an-order/SKILL.md) which customer orders
   are affected.
 
-## Never
+## Boundaries
+
+**Free to do:** count stock, work out what to order and how much, draft the order, check a delivery against the order.
+
+**Owner's yes first:** the buy list (step 7), and separately sending the order to a supplier (step 8). Paying is not done here; it is pay-a-bill.
+
+### Never
 
 - Never send an order to a supplier without the owner's yes.
 - Never treat the yes to the buy list as the yes to send.

@@ -88,7 +88,13 @@ Find the row first. Most mistakes are made here.
 - **It is personal to someone** (health, family, money). It does not go in
   the business's pages unless the owner asks for exactly that.
 
-## Never
+## Boundaries
+
+**Free to do:** write a fact, a work note or a lesson; correct a fact you have checked, keeping what it said before.
+
+**Owner's yes first:** writing or changing a decision or the about page; deleting or overwriting a record.
+
+### Never
 
 - Never write a secret into any page, note or message.
 - Never delete or overwrite what a page said. Replace it and keep the old.

@@ -110,7 +110,13 @@ first.
 - **The lesson is unclear.** Leave it open with a question for whoever
   wrote it. Open is fine; unread is not.
 
-## Never
+## Boundaries
+
+**Free to do:** read the lessons, group them, draft the new words for the skill.
+
+**Owner's yes first:** every change to a skill, shown as old words beside new words (step 6).
+
+### Never
 
 - Never fold a lesson by weakening "What good looks like" or removing a
   line from "Never".

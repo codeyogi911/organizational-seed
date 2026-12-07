@@ -87,7 +87,13 @@ The steps in short:
 - **A question is about tax law or how something must be treated.** That is
   for the accountant. Write the question down for them; do not guess.
 
-## Never
+## Boundaries
+
+**Free to do:** match the bank, check what is owed and owing, list what does not add up, draft the month's summary.
+
+**Owner's yes first:** locking the month (step 9). Filing a tax return or paying tax is not done from this skill.
+
+### Never
 
 - Never force a match or post an entry whose only purpose is to make two
   numbers agree.

@@ -82,7 +82,13 @@ and the customer has confirmed it.
 - **Two orders for the same customer.** Ask before combining them. They may
   be gifts.
 
-## Never
+## Boundaries
+
+**Free to do:** check the order, pack or prepare it as written, record what went out and when.
+
+**Owner's yes first:** each message to a customer, and any remedy that costs money (step 6).
+
+### Never
 
 - Never promise a delivery day that depends on a carrier or a supplier as
   if it were ours. Give it as their estimate.

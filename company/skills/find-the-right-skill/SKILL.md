@@ -102,7 +102,13 @@ steps below for uncovered work.
   with both descriptions; they are merged or their "Use when" lines are
   made to differ.
 
-## Never
+## Boundaries
+
+**Free to do:** read the map and the skills, and open work under the skill that fits.
+
+**Owner's yes first:** when no skill fits, anything that would be sent, paid, published or promised.
+
+### Never
 
 - Never start work under a skill whose "Use when" does not fit.
 - Never stretch a skill over work it was not written for because it is

@@ -87,7 +87,13 @@ or two things to do about it.
 - **The owner asks "can we afford X".** Add X to the table in its week and
   show the new lowest point. That is the answer.
 
-## Never
+## Boundaries
+
+**Free to do:** read the bank and what is owed both ways, build the 13-week table, say what it shows.
+
+**Owner's yes first:** nothing is moved from this skill: moving money, delaying a payment and contacting a customer or supplier each belong to another skill and its own yes.
+
+### Never
 
 - Never start from a balance you did not read from the bank or get from the
   owner today.

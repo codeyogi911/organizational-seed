@@ -95,7 +95,13 @@ the bill with its proof, and anything not paid has a reason and a date.
 - **A supplier chases a bill we have no record of.** Ask for a copy, then
   run it from step 1.
 
-## Never
+## Boundaries
+
+**Free to do:** collect and read the bills, check each one, check the cash, draft the payment list.
+
+**Owner's yes first:** recording the bills (step 5), and separately the payment list (step 8).
+
+### Never
 
 - Never pay, or set up a payment, without the owner's yes to that list.
 - Never treat the yes to record bills as the yes to pay them.

@@ -109,7 +109,13 @@ area, and the owner has seen one real result.
 - **The owner gives a password or a card number in the chat.** Do not
   write it into any page. Say where such things should be kept instead.
 
-## Never
+## Boundaries
+
+**Free to do:** ask the setup questions, write the answers into the fact pages, draft the first routines.
+
+**Owner's yes first:** the one real piece of work in step 8, and switching on any routine that sends, pays or publishes.
+
+### Never
 
 - Never write a guess as a fact. "Not written yet" is better than wrong.
 - Never ask the owner for something a public page already says.

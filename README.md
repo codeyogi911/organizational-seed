@@ -55,7 +55,7 @@ how work moves and how the business learns from it:
 
 Every skill has the same parts in the same order: why the work matters,
 what good looks like, what to read first, the steps, what to do when the
-steps don't fit, what is never done, two numbers that show it is working,
+steps don't fit, the limits (what is free, what waits for the owner's yes, what is never done), two numbers that show it is working,
 and where the work goes next. Each step that sends, pays, publishes or
 promises is marked **Owner's yes**. The skills arrive as `draft`: use them
 as they are, let lessons improve them, and make each one `current` once it

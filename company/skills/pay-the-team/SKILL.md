@@ -86,7 +86,13 @@ books.
 - **A question is about tax, minimum pay or employment law.** This skill
   does not know your law. Write the question for the accountant or adviser.
 
-## Never
+## Boundaries
+
+**Free to do:** gather hours and changes, work out each person's pay, draft the pay sheet.
+
+**Owner's yes first:** the pay sheet (step 7). The owner or the pay provider sends the pay, and any change to a person's rate or rule comes from the owner.
+
+### Never
 
 - Never fill a missing hour, rate or result with a guess.
 - Never correct something that looks wrong without showing the owner.

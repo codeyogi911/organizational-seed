@@ -47,7 +47,13 @@ the answer on that page, then carry on.
 - **[A hard case that really comes up.]** [What to do.]
 - **[Another.]** [What to do.]
 
-## Never
+## Boundaries
+
+**Free to do:** [what may be done without asking: reading, drafting, recording.]
+
+**Owner's yes first:** [what waits for the owner, with its step number.]
+
+### Never
 
 - Never [the thing that must not happen, whatever else does].
 - Never [...]
@@ -72,6 +78,9 @@ None yet. When a lesson changes this skill, list it here with its date.
 - [ ] "What good looks like" has two to five lines, each with a when.
 - [ ] Every step that sends, pays, orders, publishes or promises says
       **Owner's yes**.
+- [ ] "Boundaries" says what is free, what waits for the owner's yes and
+      what is never done, in under 1,200 characters, so an app can hand
+      the whole of it to an agent when the work starts.
 - [ ] Every step starts with a verb and does one thing.
 - [ ] Nothing in it will be untrue next month.
 - [ ] The same thing is called by the same word throughout.

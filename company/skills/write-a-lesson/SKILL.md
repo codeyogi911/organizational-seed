@@ -108,7 +108,13 @@ already everyone's intention.
 - **A lesson already exists for this.** Add this case to it as a second
   example. A lesson that has happened twice goes first in the weekly fold.
 
-## Never
+## Boundaries
+
+**Free to do:** write what happened, what it teaches and which skill it applies to.
+
+**Owner's yes first:** nothing. A lesson changes no skill until [fold-lessons-in](../fold-lessons-in/SKILL.md) puts it in front of the owner.
+
+### Never
 
 - Never name a person as the cause. Find the missing step.
 - Never write "be more careful", "double-check" or "communicate better".

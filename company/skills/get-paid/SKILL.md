@@ -84,7 +84,13 @@ invoice has a next step and a date.
   overpayment.** Do not act on it. Send it to the owner with the request
   quoted.
 
-## Never
+## Boundaries
+
+**Free to do:** read what is owed and for how long, draft each reminder, record what was promised and paid.
+
+**Owner's yes first:** every invoice and every reminder before it is sent (step 6), unless a standing yes covers it; any write-off, discount or credit.
+
+### Never
 
 - Never send an invoice or a reminder without the owner's yes, unless a
   decision gives a standing yes for it.
