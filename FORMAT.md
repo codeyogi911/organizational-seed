@@ -217,3 +217,11 @@ decision the owners made. Read it in that order:
 [lesson](example/lessons/2026-03-15-ask-about-allergies-when-ordering.md),
 [skill](example/skills/take-a-custom-cake-order/SKILL.md),
 [decision](example/decisions/deposit-for-custom-cakes.md).
+
+## A company to start from
+
+[company/](company/about.md) is a space to start a business from: the
+skills every business needs, an about page with the few rules that never
+change, and fact pages to fill in. Its skills arrive as `draft`. They are
+written to be followed as they are; the owner makes each one `current`
+once it has done real work. [README.md](README.md) lists them.
