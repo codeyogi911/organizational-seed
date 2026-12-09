@@ -27,7 +27,7 @@ copy it with git. Keep `AGENTS.md` and `FORMAT.md`. Then either:
 
 ## The company template
 
-[company/](company/about.md) is a furnished start for any business: 28
+[company/](company/about.md) is a furnished start for any business: 29
 skills written so that a new teammate or a modest AI can follow them, an
 about page with the few rules that never change, and fact pages to fill in.
 
@@ -45,12 +45,12 @@ about page with the few rules that never change, and fact pages to fill in.
 | People | [hire-someone](company/skills/hire-someone/SKILL.md), [pay-the-team](company/skills/pay-the-team/SKILL.md) |
 | Front door | [sort-what-comes-in](company/skills/sort-what-comes-in/SKILL.md) |
 
-**How the company works** (11 skills), the same in every business. They say
+**How the company works** (12 skills), the same in every business. They say
 how work moves and how the business learns from it:
 
 | Area | Skills |
 |---|---|
-| Work | [do-a-piece-of-work](company/skills/do-a-piece-of-work/SKILL.md), [find-the-right-skill](company/skills/find-the-right-skill/SKILL.md), [ask-the-owner](company/skills/ask-the-owner/SKILL.md), [keep-a-goal](company/skills/keep-a-goal/SKILL.md), [keep-the-routines](company/skills/keep-the-routines/SKILL.md), [run-the-week](company/skills/run-the-week/SKILL.md), [set-up-the-company](company/skills/set-up-the-company/SKILL.md) |
+| Work | [do-a-piece-of-work](company/skills/do-a-piece-of-work/SKILL.md), [find-the-right-skill](company/skills/find-the-right-skill/SKILL.md), [ask-the-owner](company/skills/ask-the-owner/SKILL.md), [keep-a-goal](company/skills/keep-a-goal/SKILL.md), [find-growth](company/skills/find-growth/SKILL.md), [keep-the-routines](company/skills/keep-the-routines/SKILL.md), [run-the-week](company/skills/run-the-week/SKILL.md), [set-up-the-company](company/skills/set-up-the-company/SKILL.md) |
 | Knowledge | [write-it-down](company/skills/write-it-down/SKILL.md), [write-a-lesson](company/skills/write-a-lesson/SKILL.md), [fold-lessons-in](company/skills/fold-lessons-in/SKILL.md), [write-a-skill](company/skills/write-a-skill/SKILL.md) |
 
 Every skill has the same parts in the same order: why the work matters,

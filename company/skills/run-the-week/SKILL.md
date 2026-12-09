@@ -104,6 +104,9 @@ report from [close-the-month](../close-the-month/SKILL.md):
    the owner ([keep-a-goal](../keep-a-goal/SKILL.md)).
 3. **What should the business stop doing?** A routine nobody reads, a
    product that loses money, a channel that brings nothing.
+4. **Where is money being left behind?** Take the openings from this
+   month's [find-growth](../find-growth/SKILL.md) runs that are still open,
+   biggest first.
 
 ## When the steps don't fit
 
