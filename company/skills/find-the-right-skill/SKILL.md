@@ -68,6 +68,7 @@ steps below for uncovered work.
 | "Go through my inbox", "what came in", "what needs me today" | [sort-what-comes-in](../sort-what-comes-in/SKILL.md) |
 | "How did the week go", "what should I focus on" | [run-the-week](../run-the-week/SKILL.md) |
 | "Improve this number", "how is this going" | [keep-a-goal](../keep-a-goal/SKILL.md) |
+| "How can we grow", "where are we losing money", "this stock isn't selling" | [find-growth](../find-growth/SKILL.md) |
 | "Do this every week", "what runs when" | [keep-the-routines](../keep-the-routines/SKILL.md) |
 | "Remember this", "write this down", "these two pages disagree" | [write-it-down](../write-it-down/SKILL.md) |
 | "What did we learn", after a miss | [write-a-lesson](../write-a-lesson/SKILL.md), then [fold-lessons-in](../fold-lessons-in/SKILL.md) |

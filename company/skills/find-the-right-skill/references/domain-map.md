@@ -22,7 +22,7 @@ the business learns.
 | Money | Invoices, money owed to us, bills, payments, cash, the books, tax and other dates | close-the-month | owner | get-paid, pay-a-bill, watch-the-cash, keep-deadlines |
 | People | Hiring, pay, commission, a new starter | hire-someone | owner | pay-the-team |
 | Front door | Anything that has just arrived and has no owner yet | sort-what-comes-in | owner | |
-| Work | Doing any piece of work, what to do next, which skill, the weekly review, goals, routines, a choice for the owner, setting up | do-a-piece-of-work | owner | find-the-right-skill, run-the-week, keep-a-goal, keep-the-routines, ask-the-owner, set-up-the-company |
+| Work | Doing any piece of work, what to do next, which skill, the weekly review, goals, where to grow, routines, a choice for the owner, setting up | do-a-piece-of-work | owner | find-the-right-skill, run-the-week, keep-a-goal, find-growth, keep-the-routines, ask-the-owner, set-up-the-company |
 | Knowledge | Writing something down, lessons, changing a skill, writing a new one, whether the knowledge is healthy | write-it-down | owner | write-a-lesson, fold-lessons-in, write-a-skill |
 
 ## Changing the map

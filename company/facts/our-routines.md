@@ -26,6 +26,7 @@ name who runs each and who reads the result.
 |---|---|---|---|---|---|
 | Money owed to us | [get-paid](../skills/get-paid/SKILL.md) | Monday | Not set | The owner | Not set |
 | The cash, 13 weeks ahead | [watch-the-cash](../skills/watch-the-cash/SKILL.md) | Monday | Not set | The owner | Not set |
+| Where to grow | [find-growth](../skills/find-growth/SKILL.md) | Monday | Not set | The owner | Not set |
 | The ads review | [run-paid-ads](../skills/run-paid-ads/SKILL.md) | Monday, if ads are running | Not set | The owner | Not set |
 | Stock and what to reorder | [buy-and-restock](../skills/buy-and-restock/SKILL.md) | Tuesday, if stock is held | Not set | The owner | Not set |
 | The payment list | [pay-a-bill](../skills/pay-a-bill/SKILL.md) | Wednesday, after the cash forecast | Not set | The owner | Not set |
