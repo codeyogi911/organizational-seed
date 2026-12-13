@@ -27,17 +27,18 @@ copy it with git. Keep `AGENTS.md` and `FORMAT.md`. Then either:
 
 ## The company template
 
-[company/](company/about.md) is a furnished start for any business: 28
+[company/](company/about.md) is a furnished start for any business: 27
 skills written so that a new teammate or a modest AI can follow them, an
 about page with the few rules that never change, and fact pages to fill in.
 
-**The business** (17 skills), one for each thing every business has to do:
+**The business** (18 skills), one for each thing every business has to do:
 
 | Area | Skills |
 |---|---|
 | Sales | [answer-a-lead](company/skills/answer-a-lead/SKILL.md), [bring-customers-back](company/skills/bring-customers-back/SKILL.md) |
 | Support | [answer-a-customer](company/skills/answer-a-customer/SKILL.md), [learn-from-customers](company/skills/learn-from-customers/SKILL.md) |
-| Marketing | [publish-content](company/skills/publish-content/SKILL.md), [run-paid-ads](company/skills/run-paid-ads/SKILL.md) |
+| Marketing | [publish-content](company/skills/publish-content/SKILL.md) |
+| Advertising | [run-paid-ads](company/skills/run-paid-ads/SKILL.md) (with pages for Meta, Google and Amazon), [write-ad-copy](company/skills/write-ad-copy/SKILL.md) |
 | Offer | [set-a-price](company/skills/set-a-price/SKILL.md) |
 | Delivery | [deliver-an-order](company/skills/deliver-an-order/SKILL.md) |
 | Supply | [buy-and-restock](company/skills/buy-and-restock/SKILL.md) |
@@ -45,25 +46,27 @@ about page with the few rules that never change, and fact pages to fill in.
 | People | [hire-someone](company/skills/hire-someone/SKILL.md), [pay-the-team](company/skills/pay-the-team/SKILL.md) |
 | Front door | [sort-what-comes-in](company/skills/sort-what-comes-in/SKILL.md) |
 
-**How the company works** (11 skills), the same in every business. They say
+**How the company works** (9 skills), the same in every business. They say
 how work moves and how the business learns from it:
 
 | Area | Skills |
 |---|---|
 | Work | [do-a-piece-of-work](company/skills/do-a-piece-of-work/SKILL.md), [find-the-right-skill](company/skills/find-the-right-skill/SKILL.md), [ask-the-owner](company/skills/ask-the-owner/SKILL.md), [keep-a-goal](company/skills/keep-a-goal/SKILL.md), [keep-the-routines](company/skills/keep-the-routines/SKILL.md), [run-the-week](company/skills/run-the-week/SKILL.md), [set-up-the-company](company/skills/set-up-the-company/SKILL.md) |
-| Knowledge | [write-it-down](company/skills/write-it-down/SKILL.md), [write-a-lesson](company/skills/write-a-lesson/SKILL.md), [fold-lessons-in](company/skills/fold-lessons-in/SKILL.md), [write-a-skill](company/skills/write-a-skill/SKILL.md) |
+| Knowledge | [write-it-down](company/skills/write-it-down/SKILL.md), [write-a-skill](company/skills/write-a-skill/SKILL.md) |
 
 Every skill has the same parts in the same order: why the work matters,
 what good looks like, what to read first, the steps, what to do when the
 steps don't fit, the limits (what is free, what waits for the owner's yes, what is never done), two numbers that show it is working,
 and where the work goes next. Each step that sends, pays, publishes or
 promises is marked **Owner's yes**. The skills arrive as `draft`: use them
-as they are, let lessons improve them, and make each one `current` once it
-has done real work for you.
+as they are. Every task ends with a result, and a miss fixes the skill the
+same day. A skill becomes `current` after three good results in 30 days.
 
 The skills hold what is the same for every business. What is particular to
 yours goes on the fact pages (what you sell, what you promise, how you
-sound) and in your decisions, and the skills read those.
+sound) and in your decisions, and the skills read those. Knowledge runs from
+general to specific: an area's official skill, its variants as pages beside
+it, and your own facts on the pages it links to.
 
 ## Use it with any AI app
 

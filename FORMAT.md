@@ -9,32 +9,30 @@ follow them.
 
 | Rule | What it means |
 |---|---|
-| **One thing per page** | Each page holds one fact, lesson or skill. Link to a page instead of copying it. |
+| **One home per fact** | Each page holds one fact, decision or skill, and each fact lives on one page. Link to a page instead of copying it. Two pages should never disagree. |
 | **Say where it came from** | A page names its source and date. A fact with no source counts as unchecked. |
-| **Add, don't erase** | To correct something, add a newer page that replaces the old one. The history stays, so you can see why it changed. |
-| **Turn work into lessons** | Every skill says what good looks like. When a result misses it, or work teaches something else, write it down as a lesson and name the page it should improve. Fold it in before the same miss can happen twice. |
-| **Ask only for what steers** | Notes, lessons and facts are added freely. Changes to how work is done, what an AI is told to do, or who may do what ask the owner first. |
+| **Keep the history** | Correct a page where it stands and say why. In a folder kept in Git, the commit says why and Git keeps the old version. Without Git, add a newer page that replaces the old one. |
+| **A miss fixes the skill** | Every skill says what good looks like. Every task ends with a result, good or a miss. A miss changes the skill in the same sitting, so it cannot happen twice. |
+| **Ask only for what steers** | Task results, skill fixes after a miss and facts are added freely. Loosening how work is judged, what an AI is told to do, or who may do what asks the owner first. |
 
 ## One page looks like this
 
 ```markdown
 ---
-id: 2026-03-15-ask-about-allergies-when-ordering
-type: lesson
-date: 2026-03-15
-source: work/2026-03-14-birthday-cake-almond-sponge.md
-applies-to: skills/take-a-custom-cake-order/SKILL.md
-state: open
+id: flour-supplier
+type: fact
+date: 2026-02-10
+source: Tom, by phone
+state: current
 ---
 
-# Ask about allergies when taking a cake order
+# Where our flour comes from
 
-A child at the party could not eat nuts, and the cake had an almond sponge.
-Nobody had asked when the order was taken.
+We buy flour from the mill on Station Road, delivered every Tuesday.
+Orders close on Friday at noon.
 ```
 
-This is the example bakery's lesson on the day it was written. The lines
-between the two `---` marks say what the page is, when it was
+The lines between the two `---` marks say what the page is, when it was
 written, where it came from and whether it is still current. The rest is
 ordinary writing. Pages are Markdown, so any editor or app can open them.
 
@@ -45,17 +43,15 @@ ordinary writing. Pages are Markdown, so any editor or app can open them.
 | `id` | every page | The file name without `.md`. |
 | `type` | every page | One of the page types below. |
 | `date` | every page | The day the page was written, as `YYYY-MM-DD`. |
-| `source` | every page except work notes | Where it came from: another page in the space, a web address, or plain words such as `Tom, by phone`. |
+| `source` | every page except tasks | Where it came from: another page in the space, a web address, or plain words such as `Tom, by phone`. |
 | `state` | every page | One of the states listed for its type. |
-| `applies-to` | lessons | The page this lesson should improve, or `unknown` if nobody knows yet. |
-| `skill` | work notes | The skill the work followed, by its `name`, or `none` if no skill fit. |
-| `result` | work notes | `good` if the result met the skill's "What good looks like", `miss` if a line did not hold, or `unknown` until it can be checked. |
-| `missed` | work notes with `result: miss` | The line that did not hold, copied from the skill. |
-| `updated` | optional | The day something was last added to the page. |
+| `skill` | tasks | The skill the work followed, by its `name`, or `none` if no skill fit. |
+| `result` | tasks | `good` if the result met the skill's "What good looks like", `miss` if a line did not hold (copy that line), or `unknown` until it can be checked. |
+| `updated` | optional | The day the page last changed. On a skill, the day of its last fix. |
 | `replaces` / `replaced-by` | optional | The page this one replaces, or the newer page that replaced it. |
 
 Paths in these lines start from the top of the space, where `about.md` is. A
-work note is its own source, so it has none.
+task is its own source, so it has none.
 
 ## Page types
 
@@ -65,8 +61,12 @@ work note is its own source, so it has none.
 | `skill` | How one kind of work is done, step by step. | `draft`, `current`, `replaced` | `skills/<name>/SKILL.md` (see below) |
 | `decision` | Something the owner decided, and why. | `current`, `replaced` | `decisions/` |
 | `fact` | Something true about the world: a price, a supplier, an account. | `current`, `replaced` | `facts/` |
-| `lesson` | What a piece of work taught, and which page it should improve. | `open`, `folded-in`, `closed` | `lessons/` |
-| `work` | A note on one piece of work: what was asked, what was done, what happened. | `open`, `done` | `work/` |
+| `task` | One piece of work and how it ended. Only for a space with no task list of its own; finished tasks are removed after 30 days. | `open`, `done` | `tasks/` |
+
+**Retired types.** Older spaces may still hold `lesson` pages in `lessons/`
+and `work` pages in `work/`. They stay readable, but nothing new is written
+there. When one still says something true, move that into the skill or fact
+it was about, then clear the old page.
 
 ## Skills
 
@@ -117,8 +117,8 @@ still do the right thing when the steps don't fit the case in front of them.
 "Done when" can stay too: it says the work is finished. What good looks like
 says the work was right.
 
-Name lesson and work files with their date first, such as
-`2026-03-15-ask-about-allergies-when-ordering.md`, so they sort in order.
+Name task files with their date first, such as
+`2026-03-14-birthday-cake-for-sam.md`, so they sort in order.
 Name the others for what they are, such as `deposit-for-custom-cakes.md`.
 Make a folder only when its first page arrives.
 
@@ -167,54 +167,53 @@ Step 4 of taking a custom cake order asks for the deposit.
 
 ## How the rules play out
 
-**Adding and correcting.** Adding to a page is fine; set `updated`. When
-something a page says turns out to be wrong, write a new page with
-`replaces:` naming the old one, and set the old page to `state: replaced`
-with `replaced-by:` naming the new one. Don't delete it.
+**Correcting.** When a page is wrong, fix it where it stands and set
+`updated`. In a folder kept in Git, the commit says what changed and why,
+and the old version stays in the history. Without Git, write a new page
+with `replaces:` naming the old one, and set the old page to
+`state: replaced` with `replaced-by:` naming the new one.
 
-**The lesson loop.** Work leaves a work note that names its `skill` and says
-whether the `result` was good. A miss counts most when the owner says no to
-the result or changes it. When the work missed or taught something, write a
-lesson with `source:` naming the work note and `applies-to:` naming the page
-it should improve. Once the owner agrees, add the teaching to that page, link
-back to the lesson, and set the lesson to `folded-in`. Fold it in within a
-week, so the same miss can't happen twice. A lesson that turns out not to
-matter becomes `closed`, with a line saying why. A lesson that isn't clear
-yet stays `open`; that is fine.
+**The task loop.** Every task names its `skill` and ends with a `result`:
+good or a miss against the skill's "What good looks like". A miss counts
+most when the owner says no to the result or changes it. On a miss, the
+skill is fixed in the same sitting: the step that failed is changed, the
+skill's `updated` date is set, and the commit says what changed. There is
+no separate note about it. Git is the record.
 
 **Healthy knowledge.** Good knowledge makes the next piece of work go right
 the first time, so you judge it by results, not by how tidy the pages are.
-Look at the last month of work notes:
+Look at the last 30 days of task results:
 
 - **A skill is healthy** when its recent results met what good looks like,
   and every miss has already changed the skill.
 - **The whole space is healthy** when every skill says what good looks like,
-  no miss has happened twice, and no lesson has waited more than a week.
+  no miss has happened twice, and no two pages disagree.
 
-A skill with no recent work, or with work notes that don't say a result, is
-not known yet. It is not healthy until its results show it.
+A skill with no recent tasks, or with tasks that don't say a result, is not
+known yet. It is not healthy until its results show it.
 
-**Work with no skill yet.** Do the work and keep a work note with
-`skill: none`. If the same kind of work comes up again, write a skill for it
-as `draft`, starting with what good looks like, and ask the owner to make it
-`current`.
+**Work with no skill yet.** Do the work and mark the task `skill: none`. If
+the same kind of work comes up again, write a skill for it as `draft`,
+starting with what good looks like. A draft becomes `current` after three
+good results within 30 days with no miss since it last changed. A draft
+unused for 30 days is removed; Git keeps it.
 
-**What steers, and what doesn't.** Work notes, lessons and facts are added
-freely by anyone working in the space, including an AI. The about page,
-skills, decisions and the instructions an AI follows (`AGENTS.md`) steer
-future work, so the owner says yes before they change.
+**What steers, and what doesn't.** Task results, skill fixes after a miss
+and facts are added freely by anyone working in the space, including an AI.
+The about page, decisions, the instructions an AI follows (`AGENTS.md`), and
+any change that loosens a skill's "What good looks like", "Never" or a step
+that waits for the owner, steer future work, so the owner says yes first.
 
 **What never goes in.** Passwords, keys, card numbers and other secrets.
 Name where a secret is kept, never the secret itself.
 
 ## A worked example
 
-[example/](example/about.md) is a small invented bakery. Its work note
-records a miss against the skill's "What good looks like"; the lesson it
-led to applies to that skill and was folded into it; the skill follows a
-decision the owners made. Read it in that order:
-[work note](example/work/2026-03-14-birthday-cake-almond-sponge.md),
-[lesson](example/lessons/2026-03-15-ask-about-allergies-when-ordering.md),
+[example/](example/about.md) is a small invented bakery. Its skill for
+custom cake orders says what good looks like, and step 3 shows a miss
+fixing the skill: it was added, with its date, the week a nut-allergic
+guest was offered almond sponge. The skill follows a decision the owners
+made. Read it in that order:
 [skill](example/skills/take-a-custom-cake-order/SKILL.md),
 [decision](example/decisions/deposit-for-custom-cakes.md).
 
@@ -223,5 +222,5 @@ decision the owners made. Read it in that order:
 [company/](company/about.md) is a space to start a business from: the
 skills every business needs, an about page with the few rules that never
 change, and fact pages to fill in. Its skills arrive as `draft`. They are
-written to be followed as they are; the owner makes each one `current`
-once it has done real work. [README.md](README.md) lists them.
+written to be followed as they are, and each becomes `current` by its
+results. [README.md](README.md) lists them.

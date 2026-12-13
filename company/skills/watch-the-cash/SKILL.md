@@ -35,7 +35,7 @@ or two things to do about it.
   other fixed payments.
 - The owner's safe level of cash, in `decisions/`. If none is set, propose
   one month of fixed costs and ask.
-- Last week's forecast, in `work/`.
+- Last week's forecast, on last week's task.
 
 ## Steps
 
@@ -115,7 +115,3 @@ level, and how far last week's forecast was from what happened.
 - The payment list: [pay-a-bill](../pay-a-bill/SKILL.md)
 - A large order: [buy-and-restock](../buy-and-restock/SKILL.md)
 - The weekly review: [run-the-week](../run-the-week/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

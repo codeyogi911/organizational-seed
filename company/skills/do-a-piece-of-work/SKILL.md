@@ -21,7 +21,7 @@ honest ending.
 - Anyone can see what is being worked on, who holds it, where it stands and what it waits on, without asking. *(at any moment)*
 - Each piece of work followed a skill, or says that none fitted. *(when it starts)*
 - Every finished task says whether the result was good or a miss against the skill's "What good looks like". *(when it ends)*
-- Every miss left a lesson. *(the same day)*
+- Every miss changed the skill that missed. *(the same day)*
 
 **Done when** the task is marked done with its result, or handed to
 someone by name with everything they need to carry on.
@@ -30,15 +30,17 @@ someone by name with everything they need to carry on.
 
 - **A task** is one piece of work with an end: a customer to answer, an
   order to send, this week's review. It has one holder.
-- **A work note** is the record of a task: what was asked, what was done,
-  what happened.
+- **A task's result** is how it ended: good, a miss, or not known yet,
+  with one line on why. It lives on the task, nowhere else.
 - **A goal** is ongoing work with a number, such as "answer every customer
   within a day". Tasks are done for it.
 - **A routine** is a task that comes round on a schedule.
 
 Where the app you work in keeps its own list of tasks, goals or schedules,
 use them: they are these same things, and the app's own guide says how. In
-a plain folder, the work note in `work/` is the task.
+a plain folder with no task list, keep one page per open task in `tasks/`
+with a `result` line, and remove finished ones after 30 days. Git keeps
+them.
 
 ## What to work on next
 
@@ -82,8 +84,10 @@ while something of yours is waiting on an answer you could chase.
    by line. Mark the result `good` if every line held, `miss` if one did
    not (and copy that line), or `unknown` if it cannot be checked yet, with
    the date it can.
-8. **If it missed, or taught something, write the lesson now,** while the
-   detail is fresh ([write-a-lesson](../write-a-lesson/SKILL.md)).
+8. **If it missed, fix the skill now,** in the same sitting, while the
+   detail is fresh: change the step that failed and date the change
+   ([write-it-down](../write-it-down/SKILL.md)). If the fix needs the
+   owner's yes, propose it and say so on the task.
 9. **Save what the business should still know later** in the right place
    ([write-it-down](../write-it-down/SKILL.md)), then take the next piece
    of work.
@@ -96,16 +100,16 @@ while something of yours is waiting on an answer you could chase.
 - **The work turns out to be two things.** Split it into two tasks and say
   so in both.
 - **You find someone else's mistake.** Fix what is yours to fix, tell them
-  plainly, and write the lesson about the cause, not the person.
+  plainly, and fix the step that let it happen, not the person.
 - **The skill is wrong or out of date.** Finish the work as well as you
-  can, mark it honestly, and write a lesson that names the step. Do not
-  quietly work around it: the next person will hit the same wall.
+  can, mark it honestly, and fix the step now. Do not quietly work around
+  it: the next person will hit the same wall.
 - **It is a two-minute answer to a question.** No task is needed. If the
   same question comes a second time, it is knowledge: write it down.
 
 ## Boundaries
 
-**Free to do:** open the work, read the skill, do the steps, write the work note.
+**Free to do:** open the work, read the skill, do the steps, write the result, fix a step that missed.
 
 **Owner's yes first:** whatever the skill you are following marks **Owner's yes**. This skill adds no permission of its own.
 
@@ -128,9 +132,4 @@ and tasks that have waited more than a week with no date to look again.
 
 - Which skill: [find-the-right-skill](../find-the-right-skill/SKILL.md)
 - A choice that is not yours: [ask-the-owner](../ask-the-owner/SKILL.md)
-- What it taught: [write-a-lesson](../write-a-lesson/SKILL.md)
-- What to keep: [write-it-down](../write-it-down/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.
+- A miss to fix, and what to keep: [write-it-down](../write-it-down/SKILL.md)

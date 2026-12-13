@@ -30,7 +30,7 @@ owner.
 
 - [What we promise](../../facts/what-we-promise.md).
 - [How we sound](../../facts/how-we-sound.md).
-- Last month's reading, in `work/`, to compare.
+- Last month's reading, on last month's task, to compare.
 
 ## Steps
 
@@ -63,8 +63,8 @@ owner.
    proposed, and what changed since last month.
 8. **Owner's yes.** The owner approves each review reply and chooses which
    fixes to make. Post only what was approved.
-9. **Turn each agreed fix into work.** If it changes a skill, write a lesson
-   that names the skill, so the change is folded in and not forgotten.
+9. **Turn each agreed fix into work.** If it changes a skill, change the
+   skill now and date it ([write-it-down](../write-it-down/SKILL.md)).
 
 ## When the steps don't fit
 
@@ -104,7 +104,3 @@ how many times the top complaint came up this month against last month.
 - Customers who went quiet: [bring-customers-back](../bring-customers-back/SKILL.md)
 - Praise worth showing: [publish-content](../publish-content/SKILL.md)
 - The monthly reading feeds [run-the-week](../run-the-week/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

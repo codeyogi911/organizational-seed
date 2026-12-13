@@ -60,7 +60,7 @@ the date and what was sent, and the date to read the results is set.
 7. **Record each send** on the customer's record, and anyone who replies
    "stop" on the do-not-contact list the same day.
 8. **Read the results after 30 days:** how many replied, how many bought,
-   what they bought. Write what worked into the work note.
+   what they bought. Write what worked into the task's result.
 
 ## When the steps don't fit
 
@@ -99,7 +99,3 @@ their last order, and orders that followed a message from this skill.
 - A reply that asks to buy: [answer-a-lead](../answer-a-lead/SKILL.md)
 - A reply with a problem: [answer-a-customer](../answer-a-customer/SKILL.md)
 - Why people stopped buying: [learn-from-customers](../learn-from-customers/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

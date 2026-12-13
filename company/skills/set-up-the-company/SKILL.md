@@ -135,7 +135,3 @@ result, and "Not written yet" lines still on the pages a week later.
 - The first goal: [keep-a-goal](../keep-a-goal/SKILL.md)
 - Every piece of work from here: [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)
 - Which skill for what: [find-the-right-skill](../find-the-right-skill/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

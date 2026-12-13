@@ -11,7 +11,8 @@ metadata:
 # Keep the routines
 
 Most of what keeps a business healthy is not urgent on any single day:
-looking at the cash, chasing invoices, checking stock, folding in lessons.
+looking at the cash, chasing invoices, checking stock, keeping the skills
+sharp.
 Left to memory, it gets done when something has already gone wrong. A
 routine moves that work from "when someone remembers" to "every Monday".
 The risk on the other side is a calendar full of routines nobody reads the
@@ -41,7 +42,7 @@ owner, turn on the rows that apply and set the days. In short:
 
 - **Every working day:** sort what came in; look at open orders.
 - **Every week:** money owed to us; the cash forecast; the payment list;
-  stock; next week's content; deadlines 30 days ahead; lessons folded in;
+  stock; next week's content; deadlines 30 days ahead;
   the weekly review.
 - **Every month:** close the books; read what customers said; write to
   customers who are due; pay the team; check the knowledge is healthy.
@@ -122,7 +123,3 @@ routines whose result led to something being done in the last month.
 - Each run: [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)
 - The weekly review of all of it: [run-the-week](../run-the-week/SKILL.md)
 - A standing yes for a routine: [ask-the-owner](../ask-the-owner/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

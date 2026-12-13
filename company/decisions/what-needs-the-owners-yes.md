@@ -30,7 +30,7 @@ right up to that step, so the owner only has to read and answer.
 |---|---|---|
 | Read, search, count, compare | Always | |
 | Draft a message, post, order, invoice or report | Always | |
-| Write a work note, a lesson or a fact | Always | |
+| Write a task's result, fix a skill after a miss, or record a fact | Always | |
 | Send a message to anyone outside the business | | Yes |
 | Pay, refund, give credit or a discount | | Yes |
 | Order from a supplier | | Yes |

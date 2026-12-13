@@ -27,13 +27,10 @@ needs to bake, and the deposit is paid.
 3. Ask: "Is anyone eating this cake allergic to anything, or avoiding
    anything?" Write the answer on the slip, even if it is "no". If the
    answer is nuts, don't offer almond sponge or marzipan.
-   (From [this lesson](../../lessons/2026-03-15-ask-about-allergies-when-ordering.md).)
+   (Added on 2026-03-18, after a nut-allergic guest was offered almond
+   sponge on 2026-03-14.)
 4. Take half the price as a deposit
    ([why](../../decisions/deposit-for-custom-cakes.md)).
 5. Fill in the order slip and pin it on the board by pickup day.
 6. The day before pickup, Mira checks the slip against what she is about to
    bake.
-
-## Lessons folded in
-
-- 2026-03-18: [Ask about allergies when taking a cake order](../../lessons/2026-03-15-ask-about-allergies-when-ordering.md), now step 3.

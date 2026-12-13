@@ -54,7 +54,7 @@ or on the task, and the work that was waiting has moved.
    - **By when** an answer is needed, and what will be done meanwhile.
 6. **Ask once, in the place the owner reads.**
    [Where things are kept](../../facts/where-things-are-kept.md) names
-   it. If none is set, put the ask at the top of the task's work note and
+   it. If none is set, put the ask at the top of the task and
    say so when you hand over. Several small questions for the same day go
    together, most pressing first, each still answerable in one word.
 7. **Carry on with everything that does not depend on the answer.** Mark
@@ -107,8 +107,9 @@ guess the cost.
   in a line. If they confirm, the new decision replaces the old.
 - **The answer is "it depends" or a new question.** Find what it depends
   on, and bring that back as the one-word question.
-- **You asked something they had already decided.** Write a lesson: the
-  decision was hard to find, and that is fixable.
+- **You asked something they had already decided.** Fix it now: link that
+  decision from the skill that should have found it
+  ([write-it-down](../write-it-down/SKILL.md)).
 
 ## Boundaries
 
@@ -135,7 +136,3 @@ that a past decision already covered.
 
 - Saving the answer: [write-it-down](../write-it-down/SKILL.md)
 - The work that was waiting: [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

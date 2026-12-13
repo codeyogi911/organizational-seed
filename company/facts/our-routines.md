@@ -31,7 +31,6 @@ name who runs each and who reads the result.
 | The payment list | [pay-a-bill](../skills/pay-a-bill/SKILL.md) | Wednesday, after the cash forecast | Not set | The owner | Not set |
 | Next week's content | [publish-content](../skills/publish-content/SKILL.md) | Thursday | Not set | The owner | Not set |
 | Deadlines, 30 days ahead | [keep-deadlines](../skills/keep-deadlines/SKILL.md) | Friday | Not set | The owner | Not set |
-| Lessons folded in | [fold-lessons-in](../skills/fold-lessons-in/SKILL.md) | Friday | Not set | The owner | Not set |
 | The weekly review | [run-the-week](../skills/run-the-week/SKILL.md) | Friday, last | Not set | The owner | Not set |
 
 ## Every month
@@ -42,7 +41,7 @@ name who runs each and who reads the result.
 | What customers said | [learn-from-customers](../skills/learn-from-customers/SKILL.md) | First week | Not set | The owner | Not set |
 | Customers who are due | [bring-customers-back](../skills/bring-customers-back/SKILL.md) | Mid-month | Not set | The owner | Not set |
 | Pay the team | [pay-the-team](../skills/pay-the-team/SKILL.md) | Three working days before pay day | Not set | The owner | Not set |
-| Is the knowledge healthy | [fold-lessons-in](../skills/fold-lessons-in/SKILL.md) | Last Friday | Not set | The owner | Not set |
+| Is the knowledge healthy | [write-it-down](../skills/write-it-down/SKILL.md) | Last Friday | Not set | The owner | Not set |
 
 ## Every quarter
 
