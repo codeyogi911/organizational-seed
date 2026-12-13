@@ -31,7 +31,7 @@ said the month can be locked, and it is locked.
 
 - [Where things are kept](../../facts/where-things-are-kept.md): the
   books, the bank, sales and stock.
-- Last month's close note, in `work/`, for anything carried forward.
+- Last month's close task and its result, for anything carried forward.
 - The work of [get-paid](../get-paid/SKILL.md) and
   [pay-a-bill](../pay-a-bill/SKILL.md) for the month.
 
@@ -114,7 +114,3 @@ total of unexplained differences at the close.
 - Cash for the weeks ahead: [watch-the-cash](../watch-the-cash/SKILL.md)
 - Prices, when what a sale keeps has slipped: [set-a-price](../set-a-price/SKILL.md)
 - The month's numbers: [run-the-week](../run-the-week/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

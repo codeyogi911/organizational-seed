@@ -32,7 +32,7 @@ asked, and next week's three priorities are open tasks with holders.
 - [The numbers we watch](../../facts/numbers-we-watch.md), and each
   goal's last reading.
 - This week's finished and open tasks.
-- Last week's review, in `work/`.
+- Last week's review task and its result.
 - [Our routines](../../facts/our-routines.md).
 
 ## Steps
@@ -48,8 +48,8 @@ asked, and next week's three priorities are open tasks with holders.
    how many were good and how many were a miss.
 4. **List what is stuck:** tasks waiting more than a week, routines that
    did not run, anything overdue. For each, who or what it waits on.
-5. **List what was learned:** lessons written and lessons folded in this
-   week, one line each. If there were misses and no lessons, say so.
+5. **List what was learned:** each skill changed after a miss this week,
+   one line each. If there were misses and no skill changed, say so.
 6. **List what waits on the owner,** oldest first, each as a one-word
    question ([ask-the-owner](../ask-the-owner/SKILL.md)).
 7. **Find where the business is most held back right now.** One place: not
@@ -81,7 +81,7 @@ asked, and next week's three priorities are open tasks with holders.
 >
 > **Finished:** 41 tasks, 38 good, 3 misses (two late orders, one wrong
 > quote). **Stuck:** supplier order 28 (waiting on their date since the
-> 24th). **Learned:** 2 lessons written, 1 folded in (Sunday orders now
+> 24th). **Learned:** 2 skills changed after a miss (Sunday orders now
 > appear in Monday's list).
 >
 > **Waiting on you:** Raise the large kit from 84 to 89? I recommend yes:
@@ -119,7 +119,7 @@ report from [close-the-month](../close-the-month/SKILL.md):
 
 ## Boundaries
 
-**Free to do:** gather the week's numbers, work notes, lessons and open questions; write the week's page; propose next week's three things.
+**Free to do:** gather the week's numbers, tasks and their results, skill changes and open questions; write the week's page; propose next week's three things.
 
 **Owner's yes first:** nothing is sent or spent here. What the owner picks for next week is theirs to pick.
 
@@ -140,9 +140,5 @@ review reached the owner on its day.
 
 - Each priority, as a task: [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)
 - Questions for the owner: [ask-the-owner](../ask-the-owner/SKILL.md)
-- Lessons still open: [fold-lessons-in](../fold-lessons-in/SKILL.md)
+- A miss whose skill was not fixed: [write-it-down](../write-it-down/SKILL.md)
 - The numbers and their aims: [keep-a-goal](../keep-a-goal/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

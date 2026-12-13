@@ -60,7 +60,7 @@ the bill with its proof, and anything not paid has a reason and a date.
    anything that failed a check. On a yes, record each bill as owed, with
    its due date and what kind of cost it is, in the place
    "where things are kept" names for bills. If there is no such place yet,
-   a table in the work note is the record: say so. Recording a bill is not
+   a table on the task is the record: say so. Recording a bill is not
    paying it.
 6. **Check the cash before proposing payment.** Ask
    [watch-the-cash](../watch-the-cash/SKILL.md) for the position, and write
@@ -121,7 +121,3 @@ caught before payment.
 - The cash check: [watch-the-cash](../watch-the-cash/SKILL.md)
 - Bills and payments, for the month end: [close-the-month](../close-the-month/SKILL.md)
 - A delivery that does not match: [buy-and-restock](../buy-and-restock/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

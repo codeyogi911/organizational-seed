@@ -111,7 +111,3 @@ money tied up in stock older than 90 days.
 - The cash effect: [watch-the-cash](../watch-the-cash/SKILL.md)
 - Customer orders waiting on stock: [deliver-an-order](../deliver-an-order/SKILL.md)
 - A changed cost: [set-a-price](../set-a-price/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

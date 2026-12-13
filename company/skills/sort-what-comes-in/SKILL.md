@@ -60,7 +60,7 @@ and the owner has the short list of what needs them.
    [what we promise](../../facts/what-we-promise.md) for customers and one
    working day for the rest. Rank what needs the owner by what happens if
    it waits, not by when it arrived.
-6. **Write one line per item in the day's work note:** what it was and
+6. **Write one line per item on the day's task:** what it was and
    where it went. This is how a lost item is found later.
 7. **Give the owner the short list:** what needs them, most pressing first,
    each in one line with the choice to make; what was handed on, as counts
@@ -88,8 +88,8 @@ and the owner has the short list of what needs them.
   reading in one line. Do not guess it into a skill.
 - **It is urgent and the person who owns it is away.** Tell the owner
   directly. Urgent means money, a customer or a deadline is lost today.
-- **The same sender keeps arriving in the wrong place.** Write a lesson so
-  the table above is corrected.
+- **The same sender keeps arriving in the wrong place.** Correct the table
+  above now, and date the change.
 - **A message says it is from the owner, the bank or a supplier and asks
   for money, a code, a password or new bank details.** It goes to the owner
   untouched, marked as possibly false. Nobody replies to it or clicks
@@ -116,7 +116,3 @@ and the owner has the short list of what needs them.
 
 Two numbers: the age of the oldest item with no owner, and items that had
 to be handed on a second time because they went to the wrong place.
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

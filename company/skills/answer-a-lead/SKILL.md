@@ -79,7 +79,7 @@ answer on that page, then carry on.
 - **They say no.** Thank them, ask once what decided it, and stop. No
   further messages.
 - **They ask for something we do not sell.** Say so and refer them on. If
-  three people ask for the same thing in a month, write a lesson: it may be
+  three people ask for the same thing in a month, tell the owner: it may be
   something to sell.
 - **A lead arrives outside working hours.** Draft it, and it goes first in
   the morning. Tell the owner about a warm one straight away if they asked
@@ -115,7 +115,3 @@ share of leads that became orders.
   [get-paid](../get-paid/SKILL.md)
 - Past customers who went quiet: [bring-customers-back](../bring-customers-back/SKILL.md)
 - A price nobody has set: [set-a-price](../set-a-price/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

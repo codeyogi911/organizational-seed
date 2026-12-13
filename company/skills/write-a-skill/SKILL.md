@@ -3,7 +3,7 @@ name: write-a-skill
 description: "Writes or rewrites a skill so that a new person or a modest AI can follow it and get a good result the first time. Use when the same kind of work has been done twice with no skill, when a skill has grown long or confusing, when one skill is doing two jobs, and when asked to 'write a skill', 'write down how we do this' or 'improve this skill'."
 metadata:
   type: skill
-  date: "2026-12-07"
+  date: "2026-12-13"
   source: company template
   state: draft
 ---
@@ -32,7 +32,7 @@ used on real work.
 
 1. **Search for a skill that already does this.** If one does, improve it.
    Two skills for one job means two different answers.
-2. **Do the work at least twice first,** and keep the work notes. A skill
+2. **Do the work at least twice first,** and keep those tasks. A skill
    written from imagination describes problems that never happen and
    misses the ones that do.
 3. **Decide that it is one kind of work.** One trigger, one owner, one
@@ -72,7 +72,9 @@ order, so a reader who has learned one can find their way in any.
    moment work starts, before the agent has read anything else.
 9. **How to tell it is working:** two numbers.
 10. **Hands off to:** a link to each skill that takes the work next.
-11. **Lessons folded in.**
+
+There is no history section. Each change is dated in `updated` and
+described in its commit; Git keeps the rest.
 
 ## How to write the steps
 
@@ -110,19 +112,25 @@ order, so a reader who has learned one can find their way in any.
 
 ## Try it before trusting it
 
-1. Save it with the state `draft`.
+1. Save it with the state `draft`, and add it to the map under the area it
+   belongs to.
 2. Have it followed on the next real piece of work by someone, or an AI,
    who did not write it. Watch where they hesitate, ask or go wrong. Those
    are the lines to fix, not the reader.
-3. After three pieces of work that went well, ask the owner to make it
-   `current`.
-4. Add it to the map, under the area it belongs to.
+3. **A draft becomes `current` by its results:** three good results within
+   30 days, and no miss since it last changed. Whoever closes the third
+   good task changes the state and says so in the commit.
+4. **A draft unused for 30 days is removed,** with its row on the map. Git
+   keeps it if it is ever needed again.
+5. **A miss on a current skill fixes the skill the same day** and dates the
+   change. A change to "What good looks like", "Never" or an **Owner's
+   yes** step waits for the owner.
 
 ## Boundaries
 
 **Free to do:** draft the skill in the house shape and test it on a real case.
 
-**Owner's yes first:** putting a new skill in use, and any change to "What good looks like", "Never" or an **Owner's yes** step of one already in use.
+**Owner's yes first:** any change that loosens "What good looks like", "Never" or an **Owner's yes** step.
 
 ### Never
 
@@ -130,7 +138,6 @@ order, so a reader who has learned one can find their way in any.
 - Never put a secret, or a fact that changes, into a skill.
 - Never remove a line from "Never" or weaken "What good looks like"
   without the owner's yes.
-- Never make a skill `current` yourself. The owner does.
 - Never copy another skill's text into this one. Link to it.
 
 ## How to tell it is working
@@ -140,10 +147,5 @@ questions the reader had to ask that the skill should have answered.
 
 ## Hands off to
 
-- Lessons that change it later: [fold-lessons-in](../fold-lessons-in/SKILL.md)
-- Facts and decisions it links to: [write-it-down](../write-it-down/SKILL.md)
+- A miss that changes it later, and the facts it links to: [write-it-down](../write-it-down/SKILL.md)
 - Its place on the map: [find-the-right-skill](../find-the-right-skill/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

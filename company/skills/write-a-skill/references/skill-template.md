@@ -10,7 +10,7 @@ description: "[What it does, in one sentence that starts with a verb ending in s
 metadata:
   type: skill
   date: "[YYYY-MM-DD]"
-  source: [who it came from, or the work notes it was written from]
+  source: [who it came from, or the tasks it was written from]
   state: draft
 ---
 
@@ -65,10 +65,6 @@ Two numbers: [a number], and [a number].
 ## Hands off to
 
 - [What comes next]: [link to the skill]
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.
 ````
 
 ## Check it before saving
@@ -86,5 +82,6 @@ None yet. When a lesson changes this skill, list it here with its date.
 - [ ] The same thing is called by the same word throughout.
 - [ ] It links to at least one other skill.
 - [ ] It is under about 150 lines.
-- [ ] It was written from real work, and the work notes are named in
+- [ ] It was written from real work, and those tasks are named in
       `source`.
+- [ ] It has no history section. Git keeps the history.

@@ -1,6 +1,6 @@
 # Month-end checklist and report
 
-Copy the checklist into the work note and tick each line as it is done. A
+Copy the checklist into the month's task and tick each line as it is done. A
 line that cannot be done is written as "not done" with the reason. It is
 never ticked.
 

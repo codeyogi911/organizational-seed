@@ -24,15 +24,15 @@ post that tries to do four.
 - The business learned one thing from last week's results and used it this week. *(each week)*
 
 **Done when** the week's posts are published or scheduled, last week's
-results are read, and one line in the work note says what to do more of or
-stop.
+results are read, and one line in the task's result says what to do more
+of or stop.
 
 ## Read first
 
 - [Who we sell to](../../facts/who-we-sell-to.md).
 - [How we sound](../../facts/how-we-sound.md).
 - [What we sell](../../facts/what-we-sell.md).
-- Last week's work note for this skill, for what worked.
+- Last week's task for this skill and its result, for what worked.
 
 ## Steps
 
@@ -111,7 +111,3 @@ that came from content, counted from the business's own records.
 - People who ask to buy: [answer-a-lead](../answer-a-lead/SKILL.md)
 - Putting money behind a post that worked: [run-paid-ads](../run-paid-ads/SKILL.md)
 - Complaints in the comments: [answer-a-customer](../answer-a-customer/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

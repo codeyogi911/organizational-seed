@@ -111,7 +111,3 @@ and how many sales last month went out below their floor.
 - Quoting the price to a buyer: [answer-a-lead](../answer-a-lead/SKILL.md)
 - Lowering what goods cost: [buy-and-restock](../buy-and-restock/SKILL.md)
 - What a sale keeps, for ads: [run-paid-ads](../run-paid-ads/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.
