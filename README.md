@@ -5,7 +5,10 @@ project) as a folder of plain text pages that gets more useful every time you
 work. Five rules and one page format, readable by you and by any AI app. No
 account, no special software, and nothing to leave behind if you switch apps.
 
-- [FORMAT.md](FORMAT.md): the five rules and how a page is written.
+- [FORMAT.md](FORMAT.md): the five rules and how a page is laid out.
+- [The improvement loop](https://mainmind.app/docs/improvement-loop): the one
+  guide to writing pages and skills well, and making them better. Mainmind
+  keeps it, and it works in a plain folder too.
 - [AGENTS.md](AGENTS.md): what any AI follows in a folder like this.
 - [example/](example/about.md): a small invented bakery, written this way.
 - [company/](company/about.md): a company to start from. The skills every
@@ -27,7 +30,7 @@ copy it with git. Keep `AGENTS.md` and `FORMAT.md`. Then either:
 
 ## The company template
 
-[company/](company/about.md) is a furnished start for any business: 28
+[company/](company/about.md) is a furnished start for any business: 25
 skills written so that a new teammate or a modest AI can follow them, an
 about page with the few rules that never change, and fact pages to fill in.
 
@@ -45,20 +48,20 @@ about page with the few rules that never change, and fact pages to fill in.
 | People | [hire-someone](company/skills/hire-someone/SKILL.md), [pay-the-team](company/skills/pay-the-team/SKILL.md) |
 | Front door | [sort-what-comes-in](company/skills/sort-what-comes-in/SKILL.md) |
 
-**How the company works** (11 skills), the same in every business. They say
+**How the company works** (8 skills), the same in every business. They say
 how work moves and how the business learns from it:
 
 | Area | Skills |
 |---|---|
 | Work | [do-a-piece-of-work](company/skills/do-a-piece-of-work/SKILL.md), [find-the-right-skill](company/skills/find-the-right-skill/SKILL.md), [ask-the-owner](company/skills/ask-the-owner/SKILL.md), [keep-a-goal](company/skills/keep-a-goal/SKILL.md), [keep-the-routines](company/skills/keep-the-routines/SKILL.md), [run-the-week](company/skills/run-the-week/SKILL.md), [set-up-the-company](company/skills/set-up-the-company/SKILL.md) |
-| Knowledge | [write-it-down](company/skills/write-it-down/SKILL.md), [write-a-lesson](company/skills/write-a-lesson/SKILL.md), [fold-lessons-in](company/skills/fold-lessons-in/SKILL.md), [write-a-skill](company/skills/write-a-skill/SKILL.md) |
+| Knowledge | [write-it-down](company/skills/write-it-down/SKILL.md) |
 
 Every skill has the same parts in the same order: why the work matters,
 what good looks like, what to read first, the steps, what to do when the
 steps don't fit, the limits (what is free, what waits for the owner's yes, what is never done), two numbers that show it is working,
 and where the work goes next. Each step that sends, pays, publishes or
 promises is marked **Owner's yes**. The skills arrive as `draft`: use them
-as they are, let lessons improve them, and make each one `current` once it
+as they are, correct them when a result misses, and make each one `current` once it
 has done real work for you.
 
 The skills hold what is the same for every business. What is particular to

@@ -69,9 +69,7 @@ steps below for uncovered work.
 | "How did the week go", "what should I focus on" | [run-the-week](../run-the-week/SKILL.md) |
 | "Improve this number", "how is this going" | [keep-a-goal](../keep-a-goal/SKILL.md) |
 | "Do this every week", "what runs when" | [keep-the-routines](../keep-the-routines/SKILL.md) |
-| "Remember this", "write this down", "these two pages disagree" | [write-it-down](../write-it-down/SKILL.md) |
-| "What did we learn", after a miss | [write-a-lesson](../write-a-lesson/SKILL.md), then [fold-lessons-in](../fold-lessons-in/SKILL.md) |
-| "Write down how we do this", "improve this skill" | [write-a-skill](../write-a-skill/SKILL.md) |
+| "Remember this", "write down how we do this", "what did we learn", "these two pages disagree", "improve this skill" | [write-it-down](../write-it-down/SKILL.md) |
 | A step says **Owner's yes**, or the choice is not yours | [ask-the-owner](../ask-the-owner/SKILL.md) |
 | "Get me started", a new space | [set-up-the-company](../set-up-the-company/SKILL.md) |
 | Any work at all, from start to finish | [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md) |
@@ -87,7 +85,7 @@ steps below for uncovered work.
    asked, each thing you did, what happened. It is the raw material for a
    skill.
 4. **If this kind of work has now come up twice,** write a draft skill
-   from the two work notes ([write-a-skill](../write-a-skill/SKILL.md)).
+   from the two work notes ([write-it-down](../write-it-down/SKILL.md)).
    If it was truly a one-off, say so in the note.
 
 ## Keeping the map
@@ -120,7 +118,3 @@ steps below for uncovered work.
 
 Two numbers: tasks that were moved to a different skill after they
 started, and pieces of work done with `skill: none`.
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

@@ -108,7 +108,3 @@ of money spent, and the cost of winning one new customer.
 - People who click and ask: [answer-a-lead](../answer-a-lead/SKILL.md)
 - What a sale keeps: [set-a-price](../set-a-price/SKILL.md)
 - The spend, in the cash forecast: [watch-the-cash](../watch-the-cash/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

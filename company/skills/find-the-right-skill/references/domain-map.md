@@ -23,7 +23,7 @@ the business learns.
 | People | Hiring, pay, commission, a new starter | hire-someone | owner | pay-the-team |
 | Front door | Anything that has just arrived and has no owner yet | sort-what-comes-in | owner | |
 | Work | Doing any piece of work, what to do next, which skill, the weekly review, goals, routines, a choice for the owner, setting up | do-a-piece-of-work | owner | find-the-right-skill, run-the-week, keep-a-goal, keep-the-routines, ask-the-owner, set-up-the-company |
-| Knowledge | Writing something down, lessons, changing a skill, writing a new one, whether the knowledge is healthy | write-it-down | owner | write-a-lesson, fold-lessons-in, write-a-skill |
+| Knowledge | Writing something down, what a miss taught, writing, changing, merging or retiring a skill, whether the knowledge is healthy | write-it-down | owner | |
 
 ## Changing the map
 

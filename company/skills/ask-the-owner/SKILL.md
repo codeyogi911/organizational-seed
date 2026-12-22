@@ -135,7 +135,3 @@ that a past decision already covered.
 
 - Saving the answer: [write-it-down](../write-it-down/SKILL.md)
 - The work that was waiting: [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

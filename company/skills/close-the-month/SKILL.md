@@ -114,7 +114,3 @@ total of unexplained differences at the close.
 - Cash for the weeks ahead: [watch-the-cash](../watch-the-cash/SKILL.md)
 - Prices, when what a sale keeps has slipped: [set-a-price](../set-a-price/SKILL.md)
 - The month's numbers: [run-the-week](../run-the-week/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

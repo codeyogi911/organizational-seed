@@ -110,7 +110,3 @@ number of days from invoice to payment.
 - Expected payments, for the forecast: [watch-the-cash](../watch-the-cash/SKILL.md)
 - A disputed invoice: [answer-a-customer](../answer-a-customer/SKILL.md)
 - Payments recorded, for the month end: [close-the-month](../close-the-month/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

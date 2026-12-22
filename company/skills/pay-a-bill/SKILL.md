@@ -121,7 +121,3 @@ caught before payment.
 - The cash check: [watch-the-cash](../watch-the-cash/SKILL.md)
 - Bills and payments, for the month end: [close-the-month](../close-the-month/SKILL.md)
 - A delivery that does not match: [buy-and-restock](../buy-and-restock/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

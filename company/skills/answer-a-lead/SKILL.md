@@ -115,7 +115,3 @@ share of leads that became orders.
   [get-paid](../get-paid/SKILL.md)
 - Past customers who went quiet: [bring-customers-back](../bring-customers-back/SKILL.md)
 - A price nobody has set: [set-a-price](../set-a-price/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

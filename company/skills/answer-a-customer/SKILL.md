@@ -121,7 +121,3 @@ settled in one reply.
 - A parcel that is late or lost: [deliver-an-order](../deliver-an-order/SKILL.md)
 - An invoice the customer disputes: [get-paid](../get-paid/SKILL.md)
 - A message that is not about an order: [sort-what-comes-in](../sort-what-comes-in/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

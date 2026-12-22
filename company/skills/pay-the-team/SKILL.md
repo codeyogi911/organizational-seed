@@ -114,7 +114,3 @@ runs that went out on the agreed day.
 - The books: [close-the-month](../close-the-month/SKILL.md)
 - Tax dates: [keep-deadlines](../keep-deadlines/SKILL.md)
 - A new starter: [hire-someone](../hire-someone/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.
