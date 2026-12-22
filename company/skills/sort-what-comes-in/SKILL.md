@@ -116,7 +116,3 @@ and the owner has the short list of what needs them.
 
 Two numbers: the age of the oldest item with no owner, and items that had
 to be handed on a second time because they went to the wrong place.
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

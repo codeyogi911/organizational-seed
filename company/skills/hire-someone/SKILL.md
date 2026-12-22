@@ -115,7 +115,3 @@ is still here and doing well at 90 days.
 
 - Setting up their pay: [pay-the-team](../pay-the-team/SKILL.md)
 - A choice that is the owner's: [ask-the-owner](../ask-the-owner/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

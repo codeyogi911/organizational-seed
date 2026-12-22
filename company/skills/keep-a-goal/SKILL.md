@@ -113,7 +113,3 @@ the aim over the last quarter.
 - The next try, as a task: [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)
 - The weekly review reads every goal: [run-the-week](../run-the-week/SKILL.md)
 - Changing an aim or a limit: [ask-the-owner](../ask-the-owner/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

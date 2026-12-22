@@ -109,7 +109,3 @@ share of orders where something went wrong (late, lost, damaged or wrong).
 - Stock that ran out: [buy-and-restock](../buy-and-restock/SKILL.md)
 - An invoice to send: [get-paid](../get-paid/SKILL.md)
 - The same delay again and again: [learn-from-customers](../learn-from-customers/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

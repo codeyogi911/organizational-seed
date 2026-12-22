@@ -99,7 +99,3 @@ their last order, and orders that followed a message from this skill.
 - A reply that asks to buy: [answer-a-lead](../answer-a-lead/SKILL.md)
 - A reply with a problem: [answer-a-customer](../answer-a-customer/SKILL.md)
 - Why people stopped buying: [learn-from-customers](../learn-from-customers/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

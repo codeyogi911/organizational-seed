@@ -15,10 +15,10 @@ This folder keeps knowledge in the open format described in
    what was asked, what you did, what happened. Name the `skill` you
    followed, and say whether the `result` was good or a miss against its
    "What good looks like".
-4. **Write lessons.** When the work missed or taught something, write a
-   lesson in `lessons/` that names the work note as its `source` and the page
-   it should improve as `applies-to`. Suggest folding it in; don't fold it in
-   yourself unless the owner says yes.
+4. **Learn from a miss.** Suggest the change to the skill that let it happen,
+   or leave one open lesson in `lessons/` with the work note as its `source`
+   and the page to improve as `applies-to`. How to write and improve pages is
+   in one guide: https://mainmind.app/docs/improvement-loop.
 5. **Say where facts came from.** Every page you write has a `source` (except
    work notes) and a `date`. If you can't say where something came from, say
    it is unchecked.

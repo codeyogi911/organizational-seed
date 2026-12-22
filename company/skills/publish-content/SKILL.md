@@ -111,7 +111,3 @@ that came from content, counted from the business's own records.
 - People who ask to buy: [answer-a-lead](../answer-a-lead/SKILL.md)
 - Putting money behind a post that worked: [run-paid-ads](../run-paid-ads/SKILL.md)
 - Complaints in the comments: [answer-a-customer](../answer-a-customer/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

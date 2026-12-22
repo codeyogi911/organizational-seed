@@ -21,7 +21,7 @@ honest ending.
 - Anyone can see what is being worked on, who holds it, where it stands and what it waits on, without asking. *(at any moment)*
 - Each piece of work followed a skill, or says that none fitted. *(when it starts)*
 - Every finished task says whether the result was good or a miss against the skill's "What good looks like". *(when it ends)*
-- Every miss left a lesson. *(the same day)*
+- Every miss has corrected its skill, or left one open lesson with an owner. *(the same day)*
 
 **Done when** the task is marked done with its result, or handed to
 someone by name with everything they need to carry on.
@@ -82,8 +82,8 @@ while something of yours is waiting on an answer you could chase.
    by line. Mark the result `good` if every line held, `miss` if one did
    not (and copy that line), or `unknown` if it cannot be checked yet, with
    the date it can.
-8. **If it missed, or taught something, write the lesson now,** while the
-   detail is fresh ([write-a-lesson](../write-a-lesson/SKILL.md)).
+8. **Learn from a miss.** Fix the step that let it happen, with the owner's
+   yes, or leave one open lesson ([write-it-down](../write-it-down/SKILL.md)).
 9. **Save what the business should still know later** in the right place
    ([write-it-down](../write-it-down/SKILL.md)), then take the next piece
    of work.
@@ -96,7 +96,7 @@ while something of yours is waiting on an answer you could chase.
 - **The work turns out to be two things.** Split it into two tasks and say
   so in both.
 - **You find someone else's mistake.** Fix what is yours to fix, tell them
-  plainly, and write the lesson about the cause, not the person.
+  plainly, and fix the cause, not the person.
 - **The skill is wrong or out of date.** Finish the work as well as you
   can, mark it honestly, and write a lesson that names the step. Do not
   quietly work around it: the next person will hit the same wall.
@@ -128,9 +128,4 @@ and tasks that have waited more than a week with no date to look again.
 
 - Which skill: [find-the-right-skill](../find-the-right-skill/SKILL.md)
 - A choice that is not yours: [ask-the-owner](../ask-the-owner/SKILL.md)
-- What it taught: [write-a-lesson](../write-a-lesson/SKILL.md)
-- What to keep: [write-it-down](../write-it-down/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.
+- A miss to fix, and what to keep: [write-it-down](../write-it-down/SKILL.md)

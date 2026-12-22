@@ -140,9 +140,5 @@ review reached the owner on its day.
 
 - Each priority, as a task: [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)
 - Questions for the owner: [ask-the-owner](../ask-the-owner/SKILL.md)
-- Lessons still open: [fold-lessons-in](../fold-lessons-in/SKILL.md)
+- Lessons still open: [write-it-down](../write-it-down/SKILL.md)
 - The numbers and their aims: [keep-a-goal](../keep-a-goal/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

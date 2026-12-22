@@ -104,7 +104,3 @@ how many times the top complaint came up this month against last month.
 - Customers who went quiet: [bring-customers-back](../bring-customers-back/SKILL.md)
 - Praise worth showing: [publish-content](../publish-content/SKILL.md)
 - The monthly reading feeds [run-the-week](../run-the-week/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.

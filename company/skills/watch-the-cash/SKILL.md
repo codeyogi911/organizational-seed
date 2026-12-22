@@ -115,7 +115,3 @@ level, and how far last week's forecast was from what happened.
 - The payment list: [pay-a-bill](../pay-a-bill/SKILL.md)
 - A large order: [buy-and-restock](../buy-and-restock/SKILL.md)
 - The weekly review: [run-the-week](../run-the-week/SKILL.md)
-
-## Lessons folded in
-
-None yet. When a lesson changes this skill, list it here with its date.
