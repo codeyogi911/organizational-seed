@@ -22,8 +22,9 @@ This folder keeps knowledge in the open format described in
 5. **Say where facts came from.** Every page you write has a `source` (except
    work notes) and a `date`. If you can't say where something came from, say
    it is unchecked.
-6. **Add, don't erase.** Don't delete or overwrite pages. To correct one,
-   write a newer page that replaces it, as FORMAT.md describes.
+6. **Replace, don't pile up.** To correct a page, change the line that is
+   wrong, and every other page that says the same. Leave work notes and past
+   decisions as they were, as FORMAT.md describes.
 7. **Ask before changing what steers.** Work notes, lessons and facts you may
    add freely. Ask the owner before you change `about.md`, a skill, a
    decision or this file.

@@ -35,7 +35,8 @@ This page holds only what this business does its own way. Keep it that way.
 ## Limits
 
 - The owner says yes before a skill, a decision or the about page changes.
-- A wrong page is replaced by a newer one that names it, not deleted.
+- A wrong line is replaced where it stands, on every page that says it. Work
+  notes and past decisions stay as they were.
 - A password, a key or a card number is never written here. Write where it is
   kept.
 - Personal things (health, family, money) stay out unless the owner asks for
