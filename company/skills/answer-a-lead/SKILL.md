@@ -56,10 +56,9 @@ answer on that page, then carry on.
    For "not a fit", say so kindly and name someone who can help if we know
    one. Patterns are in [references/replies.md](references/replies.md).
 4. **Quote only from the page.** Use the prices on "what we sell". If they
-   ask for something not on it, or for a discount, look in `decisions/` for
-   a case like it. If there is none, use
-   [ask-the-owner](../ask-the-owner/SKILL.md) with the lowest price from
-   [set-a-price](../set-a-price/SKILL.md) beside it.
+   ask for something not on it, or for a discount, follow the
+   Decisions on this page. If none fits, ask the owner, with the lowest
+   price from [set-a-price](../set-a-price/SKILL.md) beside the question.
 5. **Owner's yes: the reply.** Show the draft beside the enquiry. Send only
    what was approved. A quote that commits the business to a price or a date
    is named as such when you ask.

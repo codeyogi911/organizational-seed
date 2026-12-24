@@ -30,7 +30,7 @@ made and checked, and each change is written down with its date.
 
 - [What we sell](../../facts/what-we-sell.md): what each sale keeps after
   every cost. This sets the most an ad may cost per sale.
-- The owner's spending limit, in `decisions/`. If there is none, ask before
+- The owner's spending limit, under Decisions on this page. If there is none, ask before
   anything else: no limit means no spend.
 - Last week's work note for this skill.
 

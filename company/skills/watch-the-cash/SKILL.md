@@ -33,7 +33,7 @@ or two things to do about it.
   invoices and bills.
 - [Dates we must not miss](../../facts/dates-we-must-not-miss.md): tax and
   other fixed payments.
-- The owner's safe level of cash, in `decisions/`. If none is set, propose
+- The owner's safe level of cash, under Decisions on this page. If none is set, propose
   one month of fixed costs and ask.
 - Last week's forecast, in `work/`.
 

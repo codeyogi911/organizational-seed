@@ -54,8 +54,8 @@ answer on that page, then carry on.
 4. **Choose the fix from what we promise.** If the page covers the case, use
    it. If the customer wants more than the page allows, the answer is a kind
    no, the reason, and what we can do instead. If the page is silent or two
-   lines disagree, look in `decisions/` for a case like it; if there is
-   none, use [ask-the-owner](../ask-the-owner/SKILL.md) before drafting.
+   lines disagree, follow the Decisions on this page; if none fits, ask the owner
+   before drafting ([what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)).
 5. **Draft one complete reply.** In this order: what happened, in one or two
    plain sentences; what we are doing about it and by when; anything we need
    from them, asked once; who to reply to. Say sorry once when it was our
@@ -96,7 +96,7 @@ answer on that page, then carry on.
 
 **Free to do:** read the message, the order and what we promised; draft the reply; record what happened.
 
-**Owner's yes first:** sending any reply (step 7); a refund, replacement, credit or anything else that costs money (step 8). A standing yes in `decisions/` covers only the kind of reply it names.
+**Owner's yes first:** sending any reply (step 7); a refund, replacement, credit or anything else that costs money (step 8). A standing yes under Decisions covers only the kind of reply it names.
 
 ### Never
 

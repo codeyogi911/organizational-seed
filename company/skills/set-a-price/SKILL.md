@@ -31,7 +31,7 @@ and it is live wherever the business sells.
 
 - [What we sell](../../facts/what-we-sell.md): costs, and the least the
   owner wants to keep from a sale.
-- Past price decisions in `decisions/`.
+- Past price decisions, under Decisions on this page.
 
 ## Steps
 
@@ -76,8 +76,8 @@ A discount is a price. Test it against the floor before proposing it:
 ## When the steps don't fit
 
 - **A customer asks to match a competitor's price.** Check the competitor's
-  price is real and like for like, check our floor, then use
-  [ask-the-owner](../ask-the-owner/SKILL.md) with both numbers.
+  price is real and like for like, check our floor, then ask the
+  owner, with both numbers.
 - **A cost is unknown.** Propose the price with the unknown named, and what
   it would have to be for the price to still work.
 - **It is a service priced by the job.** The cost is hours times what an

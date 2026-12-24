@@ -36,8 +36,7 @@ written on the goal, and the next step is an open task.
 ## Setting a goal
 
 1. **Say the aim in the owner's words.** "Make the ads pay for
-   themselves." It is theirs to set, so if they have not said it, use
-   [ask-the-owner](../ask-the-owner/SKILL.md).
+   themselves." It is theirs to set, so if they have not said it, ask them.
 2. **Choose one number that shows it,** and say exactly how it is read:
    which records, which period, what is counted. "Sales from ad visits
    divided by ad spend, per week, from our own order records." Two people
@@ -112,4 +111,4 @@ the aim over the last quarter.
 
 - The next try, as a task: [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)
 - The weekly review reads every goal: [run-the-week](../run-the-week/SKILL.md)
-- Changing an aim or a limit: [ask-the-owner](../ask-the-owner/SKILL.md)
+- Changing an aim or a limit: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)

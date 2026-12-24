@@ -48,12 +48,12 @@ about page with the few rules that never change, and fact pages to fill in.
 | People | [hire-someone](company/skills/hire-someone/SKILL.md), [pay-the-team](company/skills/pay-the-team/SKILL.md) |
 | Front door | [sort-what-comes-in](company/skills/sort-what-comes-in/SKILL.md) |
 
-**How the company works** (8 skills), the same in every business. They say
+**How the company works** (7 skills), the same in every business. They say
 how work moves and how the business learns from it:
 
 | Area | Skills |
 |---|---|
-| Work | [do-a-piece-of-work](company/skills/do-a-piece-of-work/SKILL.md), [find-the-right-skill](company/skills/find-the-right-skill/SKILL.md), [ask-the-owner](company/skills/ask-the-owner/SKILL.md), [keep-a-goal](company/skills/keep-a-goal/SKILL.md), [keep-the-routines](company/skills/keep-the-routines/SKILL.md), [run-the-week](company/skills/run-the-week/SKILL.md), [set-up-the-company](company/skills/set-up-the-company/SKILL.md) |
+| Work | [do-a-piece-of-work](company/skills/do-a-piece-of-work/SKILL.md), [find-the-right-skill](company/skills/find-the-right-skill/SKILL.md), [keep-a-goal](company/skills/keep-a-goal/SKILL.md), [keep-the-routines](company/skills/keep-the-routines/SKILL.md), [run-the-week](company/skills/run-the-week/SKILL.md), [set-up-the-company](company/skills/set-up-the-company/SKILL.md) |
 | Knowledge | [write-it-down](company/skills/write-it-down/SKILL.md) |
 
 Every skill has the same parts in the same order: why the work matters,

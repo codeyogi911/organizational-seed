@@ -29,7 +29,7 @@ This page holds only what this business does its own way. Keep it that way.
 | How one piece of work went | Its work note in `work/`, with the result |
 | A miss you cannot fix now | One open lesson in `lessons/`, naming the page it should improve |
 | A fact: a price, terms, an address | `facts/`, one page each, such as [what we sell](../../facts/what-we-sell.md) |
-| Something the owner chose, and why | `decisions/`, in their words |
+| A choice the owner made that should guide later work | Under Decisions on the page for that work: the date, the choice and their exact words |
 | A kind of work done twice | A draft skill in `skills/`, with a row on [the map](../find-the-right-skill/references/domain-map.md) |
 
 ## Limits
@@ -44,5 +44,5 @@ This page holds only what this business does its own way. Keep it that way.
 
 ## Hands off to
 
-- A choice that is the owner's: [ask-the-owner](../ask-the-owner/SKILL.md)
+- A choice that is the owner's: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)
 - Where a skill sits: [find-the-right-skill](../find-the-right-skill/SKILL.md)

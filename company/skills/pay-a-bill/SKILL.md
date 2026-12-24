@@ -32,7 +32,7 @@ the bill with its proof, and anything not paid has a reason and a date.
   supplier.
 - [Where things are kept](../../facts/where-things-are-kept.md): where
   bills and the bank are.
-- The owner's rules on who may pay what, in `decisions/`.
+- The owner's rules on who may pay what, under Decisions on this page.
 
 ## Steps
 
