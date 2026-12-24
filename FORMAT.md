@@ -11,7 +11,7 @@ follow them.
 |---|---|
 | **One thing per page** | Each page holds one fact, lesson or skill. Link to a page instead of copying it. |
 | **Say where it came from** | A page names its source and date. A fact with no source counts as unchecked. |
-| **Add, don't erase** | To correct something, add a newer page that replaces the old one. The history stays, so you can see why it changed. |
+| **Replace, don't pile up** | To correct something, change the line that is wrong, so a page says only how things are now. The folder's history keeps what it used to say. |
 | **Learn from each result** | Every skill says what good looks like. When a result misses it, correct the skill before the same miss can happen twice, or leave one lesson naming the page to improve. |
 | **Ask only for what steers** | Notes, lessons and facts are added freely. Changes to how work is done, what an AI is told to do, or who may do what ask the owner first. |
 
@@ -51,7 +51,7 @@ ordinary writing. Pages are Markdown, so any editor or app can open them.
 | `skill` | work notes | The skill the work followed, by its `name`, or `none` if no skill fit. |
 | `result` | work notes | `good` if the result met the skill's "What good looks like", `miss` if a line did not hold, or `unknown` until it can be checked. |
 | `missed` | work notes with `result: miss` | The line that did not hold, copied from the skill. |
-| `updated` | optional | The day something was last added to the page. |
+| `updated` | optional | The day the page was last changed. |
 | `replaces` / `replaced-by` | optional | The page this one replaces, or the newer page that replaced it. |
 
 Paths in these lines start from the top of the space, where `about.md` is. A
@@ -155,10 +155,14 @@ Step 4 of taking a custom cake order asks for the deposit.
 
 ## How the rules play out
 
-**Adding and correcting.** Adding to a page is fine; set `updated`. When
-something a page says turns out to be wrong, write a new page with
-`replaces:` naming the old one, and set the old page to `state: replaced`
-with `replaced-by:` naming the new one. Don't delete it.
+**Correcting.** Put the new rule where the old one stood, on every page that
+says it, and set `updated`. A second page or section beside the old one leaves
+two answers, and the next reader may follow the wrong one. Keep the folder in
+git, or anywhere that keeps earlier versions, so the old text can be found.
+Two kinds of page are records of a day, so leave them as they were: a work
+note, once its result and state are filled in, and a decision. When the owner decides again, write a new decision with
+`replaces:` naming the old one, set the old one to `state: replaced` with
+`replaced-by:` naming the new one, and correct the skill that follows it.
 
 **Learning from work.** A work note names its `skill` and says whether the
 `result` was good. Fix what a miss shows in the skill itself. If that has to
