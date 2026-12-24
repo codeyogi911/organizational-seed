@@ -70,9 +70,8 @@ sound) and in your decisions, and the skills read those.
 
 ## Use it with any AI app
 
-Many apps that work in a folder, such as Codex and Cursor, read `AGENTS.md`
-on their own, and `CLAUDE.md` points Claude Code to it. If yours reads
-neither, tell it to read `AGENTS.md` first. In a chat app such as
+Many apps that work in a folder, such as Claude Code, Codex and Cursor, read
+`AGENTS.md` on their own. If yours does not, tell it to read `AGENTS.md` first. In a chat app such as
 ChatGPT, Claude or Grok, add `AGENTS.md`, `FORMAT.md` and your space's pages
 to the chat, then paste:
 
