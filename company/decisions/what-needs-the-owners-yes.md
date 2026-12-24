@@ -36,7 +36,7 @@ right up to that step, so the owner only has to read and answer.
 | Order from a supplier | | Yes |
 | Publish a post, a page, a price or an ad | | Yes |
 | Sign or accept terms | | Yes |
-| Delete or overwrite a record | | Yes |
+| Delete or overwrite what cannot be restored | | Yes |
 | Change a skill, a decision or the about page | | Yes |
 
 **A standing yes.** When the owner is tired of saying yes to the same safe

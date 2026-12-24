@@ -160,7 +160,7 @@ says it, and set `updated`. A second page or section beside the old one leaves
 two answers, and the next reader may follow the wrong one. Keep the folder in
 git, or anywhere that keeps earlier versions, so the old text can be found.
 Two kinds of page are records of a day, so leave them as they were: a work
-note, and a decision. When the owner decides again, write a new decision with
+note, once its result and state are filled in, and a decision. When the owner decides again, write a new decision with
 `replaces:` naming the old one, set the old one to `state: replaced` with
 `replaced-by:` naming the new one, and correct the skill that follows it.
 
