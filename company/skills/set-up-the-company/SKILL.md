@@ -61,7 +61,7 @@ area, and the owner has seen one real result.
       look after?
    2. What matters most, in order, when two things pull apart?
    3. Where are orders, customer messages, the books, the bank and stock
-      kept, and where do you want questions for you to arrive?
+      kept?
    4. What does a typical sale cost you to deliver, roughly, and what is
       the least you want to keep from it?
    5. What takes most of your time each week that you wish it did not?
@@ -71,8 +71,9 @@ area, and the owner has seen one real result.
    9. What dates must never be missed: tax, licences, insurance, a lease?
    10. What may be done without asking you, and what must always wait?
 6. **Write the answers where they belong:** who's who and what matters on
-   `about.md`; the rest on the fact pages; the last answer as a decision
-   beside [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md).
+   `about.md`; the rest on the fact pages; the last answer on
+   [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md),
+   and a limit for one kind of work under Decisions on its skill.
    The owner's yes covers `about.md` and the decision, since they are
    their own words. Read each back in one line before saving.
 7. **Put names on the map.** On

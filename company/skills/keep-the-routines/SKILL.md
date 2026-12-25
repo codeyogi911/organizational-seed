@@ -121,4 +121,4 @@ routines whose result led to something being done in the last month.
 
 - Each run: [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)
 - The weekly review of all of it: [run-the-week](../run-the-week/SKILL.md)
-- A standing yes for a routine: [ask-the-owner](../ask-the-owner/SKILL.md)
+- A standing yes for a routine: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)

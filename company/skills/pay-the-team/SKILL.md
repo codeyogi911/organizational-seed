@@ -75,9 +75,8 @@ books.
   If no answer comes before the cut-off, tell the owner; they decide
   whether to pay on what is known and correct next time.
 - **A commission depends on a sale that was later refunded or not yet
-  paid.** Follow the agreement. If it is silent, use
-  [ask-the-owner](../ask-the-owner/SKILL.md), and the answer becomes a
-  decision for every later case.
+  paid.** Follow the agreement. If it is silent, ask the owner, and keep the
+  answer under Decisions on this page for every later case.
 - **Someone was underpaid or overpaid last time.** Show the owner the
   amount and the cause. Underpayment is put right at once. Recovering an
   overpayment is discussed with the person first.

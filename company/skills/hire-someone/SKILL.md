@@ -114,4 +114,4 @@ is still here and doing well at 90 days.
 ## Hands off to
 
 - Setting up their pay: [pay-the-team](../pay-the-team/SKILL.md)
-- A choice that is the owner's: [ask-the-owner](../ask-the-owner/SKILL.md)
+- A choice that is the owner's: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)

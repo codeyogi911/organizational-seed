@@ -21,7 +21,6 @@ it is kept.*
 | The bank | Not written yet | |
 | Posts and ads | Not written yet | |
 | Pay and people | Not written yet | |
-| Questions for the owner, and where the owner answers | Not written yet | |
 
 When there is no app for something, a spreadsheet or a page in this folder
 is a fine answer. Say which.

@@ -41,7 +41,7 @@ right up to that step, so the owner only has to read and answer.
 
 **A standing yes.** When the owner is tired of saying yes to the same safe
 thing, they give a standing yes: a decision that names one kind of action
-and its limits. Write it as its own page here, in their words, for example:
+and its limits. Write it under Decisions on the page for that work, in their words, for example:
 "Answers to 'where is my order' may be sent without asking when the tracking
 link works." Work inside the limits then goes ahead and is reported after.
 Anything outside the limits still waits.
@@ -50,5 +50,14 @@ Anything outside the limits still waits.
 changed draft. A yes to a list of bills is not a yes to bills added later.
 Silence is never a yes.
 
-**How to ask.** Use [ask-the-owner](../skills/ask-the-owner/SKILL.md): one
-question, a recommendation, an answer in one word.
+**How to ask.** First read the page for the work, with its Decisions: never
+ask what it already settles or what you could find out. Then ask in the app
+you and the owner are both using. Put the question first, in one sentence
+they can answer in one word, with what you recommend and why, the facts it
+rests on, and what happens on yes and on no. Get on with everything that does
+not depend on the answer. When a routine runs and nobody is there, leave that
+step undone and say so in its report.
+
+**After the answer.** A yes to one job covers that job. A choice that should
+guide later work goes under Decisions on the page for that work, with the
+date and the owner's exact words.

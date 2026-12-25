@@ -33,7 +33,7 @@ invoice has a next step and a date.
   invoices and the bank are.
 - [How we sound](../../facts/how-we-sound.md).
 - The payment terms the business gives, on
-  [what we promise](../../facts/what-we-promise.md) or in `decisions/`.
+  [what we promise](../../facts/what-we-promise.md) or under its Decisions.
 
 ## Steps
 
@@ -65,8 +65,8 @@ invoice has a next step and a date.
 8. **Bring the hard ones to the owner** with the facts: over 30 days late
    after three reminders, a promised date missed, or a customer in trouble.
    Stopping work, charging interest, a payment plan or using a collector
-   are the owner's choices, through
-   [ask-the-owner](../ask-the-owner/SKILL.md).
+   are the owner's choices
+   ([what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)).
 
 ## When the steps don't fit
 

@@ -73,11 +73,11 @@ while something of yours is waiting on an answer you could chase.
 5. **Do the work, and keep the task true as it moves.** After each sitting
    it says: what happened, the next step, who it waits on, and the date to
    look again. A task that waits with no date is a task that is lost.
-6. **When a choice is not yours, stop at it.** Look in `decisions/` for a
-   case like it. If there is none, use
-   [ask-the-owner](../ask-the-owner/SKILL.md), and note on the task that it
-   waits on the owner. Carry on with any part that does not depend on the
-   answer.
+6. **When a choice is not yours, stop at it.** Follow the
+   Decisions on the page for the work. If none fits, ask the owner in the
+   app you are both using ([what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)), and
+   note on the task that it waits on them. Carry on with any part that does
+   not depend on the answer.
 7. **End it honestly.** Read the skill's "What good looks like" again, line
    by line. Mark the result `good` if every line held, `miss` if one did
    not (and copy that line), or `unknown` if it cannot be checked yet, with
@@ -127,5 +127,5 @@ and tasks that have waited more than a week with no date to look again.
 ## Hands off to
 
 - Which skill: [find-the-right-skill](../find-the-right-skill/SKILL.md)
-- A choice that is not yours: [ask-the-owner](../ask-the-owner/SKILL.md)
+- A choice that is not yours: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)
 - A miss to fix, and what to keep: [write-it-down](../write-it-down/SKILL.md)

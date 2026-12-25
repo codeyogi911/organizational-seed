@@ -23,7 +23,8 @@ claimed back, an allowance for returns), before advertising.
 - Above it: every order loses money, however many there are.
 
 If customers usually buy again, the owner may accept a first sale at a
-loss. That is their decision, written in `decisions/`, with the amount.
+loss. That is their decision, written under Decisions on
+[run-paid-ads](../SKILL.md), with the amount.
 
 ## How much data is enough
 

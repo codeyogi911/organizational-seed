@@ -105,4 +105,4 @@ that have no owner or have not been started.
 - The books a return depends on: [close-the-month](../close-the-month/SKILL.md)
 - Payments, for the forecast: [watch-the-cash](../watch-the-cash/SKILL.md)
 - A bill that results: [pay-a-bill](../pay-a-bill/SKILL.md)
-- A choice that is the owner's: [ask-the-owner](../ask-the-owner/SKILL.md)
+- A choice that is the owner's: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)

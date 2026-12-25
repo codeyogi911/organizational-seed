@@ -70,7 +70,7 @@ steps below for uncovered work.
 | "Improve this number", "how is this going" | [keep-a-goal](../keep-a-goal/SKILL.md) |
 | "Do this every week", "what runs when" | [keep-the-routines](../keep-the-routines/SKILL.md) |
 | "Remember this", "write down how we do this", "what did we learn", "these two pages disagree", "improve this skill" | [write-it-down](../write-it-down/SKILL.md) |
-| A step says **Owner's yes**, or the choice is not yours | [ask-the-owner](../ask-the-owner/SKILL.md) |
+| A step says **Owner's yes**, or the choice is not yours | [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md) |
 | "Get me started", a new space | [set-up-the-company](../set-up-the-company/SKILL.md) |
 | Any work at all, from start to finish | [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md) |
 
@@ -95,7 +95,7 @@ steps below for uncovered work.
   skill of a new area.
 - **Adding a skill under an existing area** needs no yes. **Adding an
   area, changing which skill is official, or changing who owns an area**
-  is the owner's decision ([ask-the-owner](../ask-the-owner/SKILL.md)).
+  is the owner's decision ([what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)).
 - **Two skills that claim the same work** are a fault. Tell the owner,
   with both descriptions; they are merged or their "Use when" lines are
   made to differ.
