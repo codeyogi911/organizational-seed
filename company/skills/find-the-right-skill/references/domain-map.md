@@ -28,6 +28,6 @@ the business learns.
 ## Changing the map
 
 - A new skill gets its row before it is used.
-- Adding a skill under an existing area needs no yes.
+- Adding a skill under an existing area is yours to do.
 - Adding an area, changing which skill is official, or changing who owns
   an area is the owner's decision.

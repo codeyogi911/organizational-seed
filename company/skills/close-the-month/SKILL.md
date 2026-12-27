@@ -65,7 +65,7 @@ The steps in short:
    the answer first, then sales, what was kept after direct costs, running
    costs, profit, cash, what is owed both ways, and three things worth the
    owner's attention.
-9. **Owner's yes: lock the month.** After the yes, lock it so nothing in it
+9. **The owner approves locking the month.** Then lock it so nothing in it
    can change without a note. A correction found later is made in the
    current month and says what it corrects.
 
@@ -76,7 +76,7 @@ The steps in short:
   fee the processor took. If it is still there, report it as unexplained
   with the amount. Never add a balancing entry.
 - **A record is missing** (a statement, a marketplace report). Close
-  without it only with the owner's yes, and say on the first line of the
+  without it only if the owner agrees, and say on the first line of the
   report what is missing.
 - **A sales summary and the list of orders disagree.** Add up the orders.
   A summary is a convenience, not a source.
@@ -91,7 +91,7 @@ The steps in short:
 
 **Free to do:** match the bank, check what is owed and owing, list what does not add up, draft the month's summary.
 
-**Owner's yes first:** locking the month (step 9). Filing a tax return or paying tax is not done from this skill.
+**The owner approves:** what [the policy](../../POLICY.md) says. Filing a tax return or paying tax is not done from this skill.
 
 ### Never
 

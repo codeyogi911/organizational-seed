@@ -75,9 +75,9 @@ while something of yours is waiting on an answer you could chase.
    look again. A task that waits with no date is a task that is lost.
 6. **When a choice is not yours, stop at it.** Follow the
    Decisions on the page for the work. If none fits, ask the owner in the
-   app you are both using ([what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)), and
-   note on the task that it waits on them. Carry on with any part that does
-   not depend on the answer.
+   app you are both using ([the policy](../../POLICY.md)), and note on the
+   task that it waits on them. Carry on with any part that does not depend on
+   the answer.
 7. **End it honestly.** Read the skill's "What good looks like" again, line
    by line. Mark the result `good` if every line held, `miss` if one did
    not (and copy that line), or `unknown` if it cannot be checked yet, with
@@ -107,7 +107,7 @@ while something of yours is waiting on an answer you could chase.
 
 **Free to do:** open the work, read the skill, do the steps, write the work note.
 
-**Owner's yes first:** whatever the skill you are following marks **Owner's yes**. This skill adds no permission of its own.
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
@@ -127,5 +127,5 @@ and tasks that have waited more than a week with no date to look again.
 ## Hands off to
 
 - Which skill: [find-the-right-skill](../find-the-right-skill/SKILL.md)
-- A choice that is not yours: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)
+- What the owner approves: [the policy](../../POLICY.md)
 - A miss to fix, and what to keep: [write-it-down](../write-it-down/SKILL.md)

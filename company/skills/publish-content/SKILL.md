@@ -20,7 +20,7 @@ post that tries to do four.
 
 - The week's plan was published as planned, on the days planned. *(end of the week)*
 - Every claim, price and offer in a post is true and matches [what we sell](../../facts/what-we-sell.md). *(before publishing)*
-- Nothing was published without the owner's yes. *(right away)*
+- Everything published was approved. *(right away)*
 - The business learned one thing from last week's results and used it this week. *(each week)*
 
 **Done when** the week's posts are published or scheduled, last week's
@@ -56,7 +56,7 @@ stop.
    [answer-a-lead](../answer-a-lead/SKILL.md), praise found by
    [learn-from-customers](../learn-from-customers/SKILL.md), what happened
    in the business this week. Real beats polished.
-5. **Owner's yes: the plan.** Show the table before making anything. A wrong
+5. **The owner approves the plan.** Show the table before making anything. A wrong
    idea is free to change here and costly after the pictures are made.
 6. **Make each post.** The first line earns the second: say the useful
    thing at once. One idea, plain words, the owner's voice. Fit each place
@@ -66,7 +66,7 @@ stop.
    claims match the records. Every customer photo, name or quote has that
    customer's permission on record. Health, money or legal claims are either
    provable or removed.
-8. **Owner's yes: each post.** Show the finished post as it will appear.
+8. **The owner approves each post.** Show the finished post as it will appear.
    Publish or schedule only what was approved.
 9. **Answer what comes back.** Replies and questions under a post get an
    answer within a working day. A question about buying goes to
@@ -90,12 +90,10 @@ stop.
 
 **Free to do:** read what went out before, plan the week, write and make each post.
 
-**Owner's yes first:** the plan (step 5), and each finished post before it is published (step 8), unless a standing yes covers it.
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
-- Never publish without the owner's yes, unless a decision gives a standing
-  yes for that kind of post.
 - Never invent a price, a discount, a result, a review or a customer.
 - Never use a customer's photo, name or words without their permission.
 - Never use someone else's picture, music or text without the right to.

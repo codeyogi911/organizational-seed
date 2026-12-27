@@ -57,7 +57,7 @@ within 30 days has an owner, a start date and a next step.
 6. **Give the owner a short list:** due in 7 days, due in 30 days, and
    anything at risk, each with its owner and next step. Lead with what
    needs them.
-7. **Owner's yes** for anything that files, pays, renews, cancels or signs.
+7. **The owner approves** anything that files, pays, renews, cancels or signs.
    This skill prepares; the owner or their accountant submits.
 8. **When an item is done, keep the proof** and write where it is on the
    list. Then add the next occurrence.
@@ -85,7 +85,7 @@ within 30 days has an owner, a start date and a next step.
 
 **Free to do:** read the dates, warn ahead of each one, prepare what it needs.
 
-**Owner's yes first:** anything that files, pays, renews, cancels or signs (step 7).
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
@@ -105,4 +105,4 @@ that have no owner or have not been started.
 - The books a return depends on: [close-the-month](../close-the-month/SKILL.md)
 - Payments, for the forecast: [watch-the-cash](../watch-the-cash/SKILL.md)
 - A bill that results: [pay-a-bill](../pay-a-bill/SKILL.md)
-- A choice that is the owner's: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)
+- What the owner approves: [the policy](../../POLICY.md)

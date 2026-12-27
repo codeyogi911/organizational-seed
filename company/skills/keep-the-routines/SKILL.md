@@ -1,6 +1,6 @@
 ---
 name: keep-the-routines
-description: "Keeps the list of work that comes round on a schedule (daily, weekly, monthly), makes sure each run happens and is recorded, and adds, changes or drops a routine with the owner's yes. Use when setting up the business's regular rhythm, when checking what is due today, when a routine was missed or keeps finding nothing, and when asked 'what runs when', 'do this every week' or 'stop doing that'."
+description: "Keeps the list of work that comes round on a schedule (daily, weekly, monthly), makes sure each run happens and is recorded, and adds, changes or drops a routine. Use when setting up the business's regular rhythm, when checking what is due today, when a routine was missed or keeps finding nothing, and when asked 'what runs when', 'do this every week' or 'stop doing that'."
 metadata:
   type: skill
   date: "2026-12-07"
@@ -75,7 +75,7 @@ off than one that half-runs fifteen.
 2. **Check the timing against what it depends on.** The payment list comes
    after the cash forecast. The month's report comes after the bank is
    matched. Content is planned before the week it is for.
-3. **Owner's yes** to add one, to change how often it runs, or to drop
+3. **The owner approves** adding one, changing how often it runs, or dropping
    one. A routine spends attention every time it runs, and theirs most of
    all.
 4. **Write it on "our routines",** and if your app can run things on a
@@ -101,15 +101,12 @@ off than one that half-runs fifteen.
 
 **Free to do:** run each routine when it is due, write down the result, say when one was missed.
 
-**Owner's yes first:** adding a routine, changing how often it runs, or dropping one; any routine that sends, pays or publishes on a schedule.
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
 - Never skip a run in silence.
 - Never mark a run done because it usually finds nothing.
-- Never add, drop or re-time a routine without the owner's yes.
-- Never let a routine send, pay or publish on a schedule without a
-  standing yes that covers exactly that. Being regular is not consent.
 - Never run a routine whose result nobody reads.
 
 ## How to tell it is working
@@ -121,4 +118,4 @@ routines whose result led to something being done in the last month.
 
 - Each run: [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)
 - The weekly review of all of it: [run-the-week](../run-the-week/SKILL.md)
-- A standing yes for a routine: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)
+- What the owner approves: [the policy](../../POLICY.md)

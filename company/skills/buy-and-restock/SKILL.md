@@ -56,11 +56,11 @@ and stock is updated.
 6. **Check the cash.** Total the order, say when it must be paid, and ask
    [watch-the-cash](../watch-the-cash/SKILL.md) what that does to the lowest
    point in the weeks ahead.
-7. **Owner's yes: the buy list.** Show each line with its rate of sale,
-   days of cover, quantity and cost, the total, and the cash effect. The
-   owner approves, trims or changes it.
-8. **Owner's yes: sending the order.** This is a second, separate yes.
-   Agreeing what to buy is not yet committing the money. State the
+7. **The owner approves the buy list.** Show each line with its rate of sale,
+   days of cover, quantity and cost, the total, and the cash effect. They
+   may trim or change it.
+8. **The owner approves sending the order.** This is separate:
+   agreeing what to buy is not yet committing the money. State the
    supplier, the lines, the total and the payment terms. Then send it, and
    record the order where orders to suppliers are kept, with the expected
    arrival date.
@@ -88,12 +88,11 @@ and stock is updated.
 
 **Free to do:** count stock, work out what to order and how much, draft the order, check a delivery against the order.
 
-**Owner's yes first:** the buy list (step 7), and separately sending the order to a supplier (step 8). Paying is not done here; it is pay-a-bill.
+**The owner approves:** what [the policy](../../POLICY.md) says. Paying is not done here; it is pay-a-bill.
 
 ### Never
 
-- Never send an order to a supplier without the owner's yes.
-- Never treat the yes to the buy list as the yes to send.
+- Never treat approval of the buy list as approval to send.
 - Never reorder an item that has not sold.
 - Never size an order without subtracting what is already on its way.
 - Never invent a rate of sale, a lead time or a stock count. An item that is

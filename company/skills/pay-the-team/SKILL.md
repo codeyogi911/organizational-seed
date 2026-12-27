@@ -60,8 +60,8 @@ books.
 6. **Settle each flag with the owner, one at a time.** Write down their
    answer and where it came from ("Maria confirmed she left at 6pm").
    Recalculate.
-7. **Owner's yes: the pay sheet.** After the yes, nothing changes without a
-   new yes.
+7. **The owner approves the pay sheet.** After that, nothing changes unless
+   it is approved again.
 8. **The owner, or the pay provider, sends the pay.** This skill prepares
    the run; it does not submit it or move money.
 9. **Afterwards:** payslips out, the run recorded in the books (pay, taxes
@@ -89,7 +89,7 @@ books.
 
 **Free to do:** gather hours and changes, work out each person's pay, draft the pay sheet.
 
-**Owner's yes first:** the pay sheet (step 7). The owner or the pay provider sends the pay, and any change to a person's rate or rule comes from the owner.
+**The owner approves:** what [the policy](../../POLICY.md) says. The owner or the pay provider sends the pay, and any change to a person's rate or rule comes from the owner.
 
 ### Never
 

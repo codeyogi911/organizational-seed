@@ -61,7 +61,7 @@ owner.
 7. **Write the one-page reading:** the rating and how it moved, the top
    three problems and top three loves with counts and quotes, the fixes
    proposed, and what changed since last month.
-8. **Owner's yes.** The owner approves each review reply and chooses which
+8. **The owner approves each review reply** and chooses which
    fixes to make. Post only what was approved.
 9. **Turn each agreed fix into work.** If it changes a skill, write a lesson
    that names the skill, so the change is folded in and not forgotten.
@@ -82,11 +82,10 @@ owner.
 
 **Free to do:** read reviews, messages and returns, count what repeats, draft replies and the short list of what to fix.
 
-**Owner's yes first:** each review reply before it is posted, and which fixes to take on (step 8).
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
-- Never post a reply without the owner's yes. Public replies are permanent.
 - Never offer a refund, a discount or a gift in a public reply.
 - Never argue with a reviewer, even a wrong one.
 - Never invent a rating, a count or a quote.

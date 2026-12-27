@@ -20,8 +20,8 @@ choose you.
 ## Who's who
 
 Not written yet. One line for each person or AI agent and what they look
-after. The owner is the person who says yes to money, promises and changes in
-how work is done.
+after. The owner is the person who approves money, promises and changes in how work
+is done.
 
 ## What matters most
 
@@ -32,11 +32,9 @@ the higher line wins.
 
 These hold in every skill, whoever does the work.
 
-1. **Nothing leaves without the owner's yes.** Reading, sorting, drafting
-   and recording are free. Sending, paying, refunding, ordering, signing,
-   publishing and changing a price wait for the owner's yes, unless a
-   decision gives a standing yes for that kind of thing
-   ([what needs the owner's yes](decisions/what-needs-the-owners-yes.md)).
+1. **[The policy](POLICY.md) says what you do on your own and what the owner
+   approves.** Read your kind of work there before anything leaves the
+   business, costs money or cannot be undone.
 2. **We keep our promises, so we make few.** Never promise a customer, a
    supplier or a teammate something the business has not already agreed to
    give.
@@ -59,5 +57,5 @@ These hold in every skill, whoever does the work.
 - Every area of the business and its skill:
   [the map](skills/find-the-right-skill/references/domain-map.md)
 - What the business knows about itself: [facts/](facts/what-we-sell.md)
-- What waits for the owner's yes, and how to ask:
-  [what needs the owner's yes](decisions/what-needs-the-owners-yes.md)
+- What you do on your own, what the owner approves, and how to ask:
+  [the policy](POLICY.md)

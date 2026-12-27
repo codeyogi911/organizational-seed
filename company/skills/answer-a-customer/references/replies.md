@@ -65,8 +65,8 @@ straight to the fix.
 > £84.00 to the card you paid with. Banks usually show it within five
 > working days.
 
-State the amount, the route and the bank's timing. The refund itself still
-waits for the owner's yes.
+State the amount, the route and the bank's timing. The refund itself is
+approved first.
 
 ## A request the promise does not allow
 

@@ -51,10 +51,10 @@ the date and what was sent, and the date to read the results is set.
    something useful to them (it is time to replace the filter; the thing
    they asked about is back in stock), something new that fits what they
    bought, a simple thank-you with a question after a first order. An offer
-   of money off is the last choice, and needs the owner's yes each time.
+   of money off is the last choice.
 5. **Draft one short message per customer.** Mention what they bought. Give
    one clear next step. Make it easy to say "not now" or "stop".
-6. **Owner's yes.** Show the list with each message beside the customer's
+6. **The owner approves.** Show the list with each message beside the customer's
    history and the reason. Name the people, not only the count. Send only
    what was approved.
 7. **Record each send** on the customer's record, and anyone who replies
@@ -78,14 +78,11 @@ the date and what was sent, and the date to read the results is set.
 
 **Free to do:** read who bought and when, pick who to write to, draft each message.
 
-**Owner's yes first:** the list and every message before it is sent (step 6), unless a standing yes covers it; any discount, gift or free delivery.
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
-- Never send without the owner's yes, unless a decision gives a standing
-  yes for exactly that kind of message.
 - Never contact someone on the do-not-contact list, for any reason.
-- Never offer a discount, a gift or free delivery the owner did not approve.
 - Never write as if we know something about them that they did not tell us.
 - Never send the same message twice to someone who did not answer.
 

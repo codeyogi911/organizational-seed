@@ -51,7 +51,7 @@ asked, and next week's three priorities are open tasks with holders.
 5. **List what was learned:** lessons written and lessons folded in this
    week, one line each. If there were misses and no lessons, say so.
 6. **List what waits on the owner,** oldest first, each as a question
-   they can answer in one word ([what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)).
+   they can answer in one word ([the policy](../../POLICY.md)).
 7. **Find where the business is most held back right now.** One place: not
    enough enquiries, enquiries not becoming orders, orders late, customers
    not returning, money slow to arrive, cash too thin. The numbers and the
@@ -84,7 +84,7 @@ asked, and next week's three priorities are open tasks with holders.
 > 24th). **Learned:** 2 lessons written, 1 folded in (Sunday orders now
 > appear in Monday's list).
 >
-> **Waiting on you:** Raise the large kit from 84 to 89? I recommend yes:
+> **Waiting on you:** Raise the large kit from 84 to 89? I recommend it:
 > the carrier's new rates took 4 from each sale.
 >
 > **Where we are held back:** what we keep from each sale. It has fallen
@@ -121,7 +121,7 @@ report from [close-the-month](../close-the-month/SKILL.md):
 
 **Free to do:** gather the week's numbers, work notes, lessons and what waits on the owner; write the week's page; propose next week's three things.
 
-**Owner's yes first:** nothing is sent or spent here. What the owner picks for next week is theirs to pick.
+**The owner approves:** what [the policy](../../POLICY.md) says. What the owner picks for next week is theirs to pick.
 
 ### Never
 
@@ -139,6 +139,6 @@ review reached the owner on its day.
 ## Hands off to
 
 - Each priority, as a task: [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)
-- What waits for the owner: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)
+- What the owner approves: [the policy](../../POLICY.md)
 - Lessons still open: [write-it-down](../write-it-down/SKILL.md)
 - The numbers and their aims: [keep-a-goal](../keep-a-goal/SKILL.md)

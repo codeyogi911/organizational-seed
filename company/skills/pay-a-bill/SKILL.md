@@ -56,8 +56,8 @@ the bill with its proof, and anything not paid has a reason and a date.
    email. Nothing is paid to that supplier until the call is made. This
    applies however urgent the message sounds, and most of all when it says
    not to call.
-5. **Owner's yes: recording the bills.** Show the count, the total, and
-   anything that failed a check. On a yes, record each bill as owed, with
+5. **The owner approves recording the bills.** Show the count, the total, and
+   anything that failed a check. Then record each bill as owed, with
    its due date and what kind of cost it is, in the place
    "where things are kept" names for bills. If there is no such place yet,
    a table in the work note is the record: say so. Recording a bill is not
@@ -72,8 +72,8 @@ the bill with its proof, and anything not paid has a reason and a date.
    supplier, with the total leaving the account and the date. Note any
    discount for paying early and what it is worth, and any bill late enough
    to risk supply.
-8. **Owner's yes: the payment list.** This is a separate yes from step 5.
-   The owner approves or trims it. Never add to it after the yes.
+8. **The owner approves the payment list.** This is separate from step 5.
+   Never add to the list afterwards.
 9. **Pay, or hand the list to whoever pays,** then record each payment
    against its bill with the date, the amount and the bank reference. Send
    a remittance note where the supplier expects one.
@@ -99,12 +99,11 @@ the bill with its proof, and anything not paid has a reason and a date.
 
 **Free to do:** collect and read the bills, check each one, check the cash, draft the payment list.
 
-**Owner's yes first:** recording the bills (step 5), and separately the payment list (step 8).
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
-- Never pay, or set up a payment, without the owner's yes to that list.
-- Never treat the yes to record bills as the yes to pay them.
+- Never treat approval to record bills as approval to pay them.
 - Never change a supplier's bank details from an email, a letter or a
   bill.
 - Never pay from a statement or a reminder. Pay from the bill.

@@ -91,7 +91,7 @@ or two things to do about it.
 
 **Free to do:** read the bank and what is owed both ways, build the 13-week table, say what it shows.
 
-**Owner's yes first:** nothing is moved from this skill: moving money, delaying a payment and contacting a customer or supplier each belong to another skill and its own yes.
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
@@ -100,7 +100,7 @@ or two things to do about it.
 - Never count money that has not been agreed.
 - Never hide or soften a shortfall.
 - Never move money, delay a payment or contact a customer or supplier from
-  this skill. It proposes; other skills act, with the owner's yes.
+  this skill. It proposes; other skills act.
 - Never show a single number without saying whether it is known, expected
   or a guess.
 

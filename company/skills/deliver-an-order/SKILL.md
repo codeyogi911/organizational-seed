@@ -48,15 +48,14 @@ and the customer has confirmed it.
    going.
 4. **Tell the customer it is on its way,** with the tracking link and the
    carrier's expected day, given as the carrier's. For a service, confirm
-   the day before. This message uses a standing yes if the owner has given
-   one; otherwise it waits for the owner's yes like any other.
+   the day before. [The policy](../../POLICY.md) says whether it goes on its own.
 5. **Find the late ones before the customer does.** An order is at risk
    when it has not shipped a day before it must, when tracking has not moved
    for three days, or when a supplier or a teammate has said a date will
    slip. For each: draft a message with the cause in one line, the new
    date, and what we will do if that date slips too. Patterns are in
    [answer-a-customer](../answer-a-customer/SKILL.md).
-6. **Owner's yes** for each message to a customer and for any remedy that
+6. **The owner approves** each message to a customer and any remedy that
    costs money (faster shipping at our cost, a refund of the delivery
    charge, a replacement).
 7. **Mark it delivered** when the carrier or the customer confirms, and
@@ -86,7 +85,7 @@ and the customer has confirmed it.
 
 **Free to do:** check the order, pack or prepare it as written, record what went out and when.
 
-**Owner's yes first:** each message to a customer, and any remedy that costs money (step 6).
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
@@ -95,8 +94,6 @@ and the customer has confirmed it.
 - Never send a different item, colour or size without the customer agreeing.
 - Never mark an order delivered because it probably was.
 - Never send unpaid goods unless the customer's terms allow it.
-- Never message a customer or spend on a remedy without the owner's yes,
-  unless a decision gives a standing yes for it.
 
 ## How to tell it is working
 

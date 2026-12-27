@@ -47,7 +47,7 @@ first-week plan is written; or the owner has decided not to hire.
    requirements, the pay range, the hours and place, how to apply and by
    when. Honest about the hard parts. No requirement that is not on the
    list.
-4. **Owner's yes** to the requirements and the post before it goes
+4. **The owner approves** the requirements and the post before it goes
    anywhere.
 5. **Screen every application against the list,** following
    [references/fair-screening.md](references/fair-screening.md). For each
@@ -63,14 +63,14 @@ first-week plan is written; or the owner has decided not to hire.
    more than an hour of talk. Pay for it if it takes more than an hour.
 8. **Draft every reply:** invitations with real times, a holding note with
    the date they will hear, and declines that are kind, prompt and true.
-   **Owner's yes** before any is sent.
+   The owner approves each before it is sent.
 9. **After the interviews, set each candidate's evidence against the
    requirements** in one table, and check references for the one the owner
    prefers. The owner decides.
 10. **Draft the offer and the first week.** The offer states the role, pay,
     hours, start date and anything conditional. The first week says who
     meets them, what they need on day one, which skills here they read, and
-    what they should have done by Friday. **Owner's yes** to both. Add the
+    what they should have done by Friday. The owner approves both. Add the
     new person's pay dates to
     [dates we must not miss](../../facts/dates-we-must-not-miss.md).
 
@@ -93,13 +93,12 @@ first-week plan is written; or the owner has decided not to hire.
 
 **Free to do:** draft the requirements and the post, read applications against the written requirements, draft replies and the first-week plan.
 
-**Owner's yes first:** the requirements and the post (step 4); every invitation, decline and offer before it is sent; the first-week plan. The owner chooses who is hired.
+**The owner approves:** what [the policy](../../POLICY.md) says. The owner chooses who is hired.
 
 ### Never
 
 - Never score or mention anything not on the requirements list: age,
   gender, name, photo, address, accent, family, health, gaps in work.
-- Never send an invitation, a decline or an offer without the owner's yes.
 - Never invent a reason for a decline. Kind and brief beats specific and
   untrue.
 - Never decide the hire. Give the evidence; the owner chooses.
@@ -114,4 +113,4 @@ is still here and doing well at 90 days.
 ## Hands off to
 
 - Setting up their pay: [pay-the-team](../pay-the-team/SKILL.md)
-- A choice that is the owner's: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)
+- What the owner approves: [the policy](../../POLICY.md)

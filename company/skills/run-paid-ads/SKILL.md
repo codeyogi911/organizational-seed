@@ -14,13 +14,13 @@ Ads are the one part of marketing where money leaves every day whether or
 not anyone looks. The ad platform reports its own results generously, so
 the only honest test is the business's own records: did sales come in, and
 did each sale keep more than the ad cost to win it. This skill spends the
-owner's money, so every change has its own yes.
+owner's money, so every change is approved on its own.
 
 ## What good looks like
 
 - The owner knows what was spent, what it sold, and what was kept after the ad cost, in money, from the business's own records. *(each week)*
 - Every proposed change says the amount per month it moves and the number that will show within a week whether it worked. *(each week)*
-- No budget, ad or audience changed without the owner's yes, and spending stayed inside the limit they set. *(right away)*
+- Every change to a budget, ad or audience was approved, and spending stayed inside the limit they set. *(right away)*
 - Ads that cost more than a sale keeps were stopped within two weeks. *(within two weeks)*
 
 **Done when** the weekly reading is with the owner, approved changes are
@@ -54,7 +54,7 @@ made and checked, and each change is written down with its date.
 5. **Propose at most three changes.** For each: what to change, by name; the
    number that justifies it; the money it moves per month, in the business's
    currency, never as a percentage alone; and what to look at in a week.
-6. **Owner's yes: each change, one by one.** Budgets, pauses, restarts, new
+6. **The owner approves each change, one by one.** Budgets, pauses, restarts, new
    ads and new audiences all spend money.
 7. **Make one change at a time and write it down** with the date. Two
    changes at once and nobody can tell which one worked. Grow a budget in
@@ -85,12 +85,10 @@ made and checked, and each change is written down with its date.
 
 **Free to do:** read the numbers, compare them with the target, draft each change.
 
-**Owner's yes first:** each change, one by one, with a fresh yes for that change: budgets, pauses, restarts, new ads and new audiences (step 6). Spending never passes the owner's limit.
+**The owner approves:** what [the policy](../../POLICY.md) says. Spending never passes the owner's limit.
 
 ### Never
 
-- Never change a budget, an ad or an audience without a fresh yes for that
-  change.
 - Never spend past the owner's limit, even for a day.
 - Never report the platform's numbers as the result.
 - Never judge an ad on a few days or a handful of clicks.

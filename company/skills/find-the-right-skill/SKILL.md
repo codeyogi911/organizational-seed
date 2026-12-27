@@ -70,7 +70,7 @@ steps below for uncovered work.
 | "Improve this number", "how is this going" | [keep-a-goal](../keep-a-goal/SKILL.md) |
 | "Do this every week", "what runs when" | [keep-the-routines](../keep-the-routines/SKILL.md) |
 | "Remember this", "write down how we do this", "what did we learn", "these two pages disagree", "improve this skill" | [write-it-down](../write-it-down/SKILL.md) |
-| A step says **Owner's yes**, or the choice is not yours | [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md) |
+| "May I do this?", or a choice that is not yours | [the policy](../../POLICY.md) |
 | "Get me started", a new space | [set-up-the-company](../set-up-the-company/SKILL.md) |
 | Any work at all, from start to finish | [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md) |
 
@@ -79,8 +79,8 @@ steps below for uncovered work.
 1. **Check once more** that it is not a variant of work a skill covers. A
    quote for a new kind of customer is still answer-a-lead.
 2. **Do the smallest safe version.** Read, find out, draft. Everything on
-   the about page under "What never changes" still holds: nothing is
-   sent, paid, published or promised without the owner's yes.
+   the about page under "What never changes" still holds, and
+   [the policy](../../POLICY.md) says what you may do on your own.
 3. **Keep a work note with `skill: none`,** written carefully: what was
    asked, each thing you did, what happened. It is the raw material for a
    skill.
@@ -93,9 +93,9 @@ steps below for uncovered work.
 - **A new skill gets a row** on [the map](references/domain-map.md)
   before it is used: under its area's official skill, or as the official
   skill of a new area.
-- **Adding a skill under an existing area** needs no yes. **Adding an
+- **Adding a skill under an existing area** is yours to do. **Adding an
   area, changing which skill is official, or changing who owns an area**
-  is the owner's decision ([what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)).
+  is the owner's decision ([the policy](../../POLICY.md)).
 - **Two skills that claim the same work** are a fault. Tell the owner,
   with both descriptions; they are merged or their "Use when" lines are
   made to differ.
@@ -104,7 +104,7 @@ steps below for uncovered work.
 
 **Free to do:** read the map and the skills, and open work under the skill that fits.
 
-**Owner's yes first:** when no skill fits, anything that would be sent, paid, published or promised.
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 

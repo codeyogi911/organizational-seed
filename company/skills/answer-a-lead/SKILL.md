@@ -19,7 +19,7 @@ nobody replied, or nobody followed up.
 
 - Every enquiry gets a real answer to its question within one working hour. *(same day)*
 - Every lead has a next step and a date until it ends as won, lost or not a fit. *(checked weekly)*
-- Every price quoted came from [what we sell](../../facts/what-we-sell.md), and no discount was offered without the owner's yes. *(right away)*
+- Every price quoted came from [what we sell](../../facts/what-we-sell.md), and every discount was approved. *(right away)*
 - A lead that ended has its reason written down. *(when it ends)*
 
 **Done when** the lead is won (hand to
@@ -59,7 +59,7 @@ answer on that page, then carry on.
    ask for something not on it, or for a discount, follow the
    Decisions on this page. If none fits, ask the owner, with the lowest
    price from [set-a-price](../set-a-price/SKILL.md) beside the question.
-5. **Owner's yes: the reply.** Show the draft beside the enquiry. Send only
+5. **The owner approves the reply.** Show the draft beside the enquiry. Send only
    what was approved. A quote that commits the business to a price or a date
    is named as such when you ask.
 6. **Set the next step and its date.** Every open lead has both.
@@ -92,12 +92,10 @@ answer on that page, then carry on.
 
 **Free to do:** read the enquiry, check what we sell and what it costs, draft the reply, record the lead.
 
-**Owner's yes first:** sending the reply or a quote (step 5), unless a standing yes covers it; any price, discount, delivery date or term that is not already written down.
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
-- Never send a reply or a quote without the owner's yes, unless a decision
-  gives a standing yes for exactly that.
 - Never invent a price, a discount, a delivery date or stock we do not have.
 - Never send "thanks, we'll be in touch". It is what they already expected.
 - Never keep writing to someone who said no or asked us to stop.
