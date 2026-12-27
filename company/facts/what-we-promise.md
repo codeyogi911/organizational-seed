@@ -10,7 +10,7 @@ state: current
 
 *A page to fill in. A line that says "Not written yet" is unknown: ask the
 owner, write the answer here with its date, and never guess it. Nobody
-offers a customer more than this page says without the owner's yes.*
+offers a customer more than this page says unless the owner approves it.*
 
 - **How fast we answer:** Not written yet.
 - **How fast we deliver:** Not written yet.

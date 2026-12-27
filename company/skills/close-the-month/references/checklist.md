@@ -48,7 +48,7 @@ Tax
 Finish
 [ ] Unexplained differences listed with amounts (or "none")
 [ ] One-page report written
-[ ] Owner has said yes to locking
+[ ] The owner approved locking the month
 [ ] Month locked
 ```
 

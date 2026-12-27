@@ -31,4 +31,6 @@ This folder keeps knowledge in the open format described in
 8. **Never store secrets.** No passwords, keys, card numbers or private
    access codes in any page. Write where a secret is kept, never the secret.
 9. **Ask before acting outside the folder.** Don't send, pay, sign or publish
-   anything on the owner's behalf unless they asked for that exact thing.
+   anything on the owner's behalf unless they asked for that exact thing. If
+   the space has a `POLICY.md`, it says what you may do and what the owner
+   approves, and it decides.

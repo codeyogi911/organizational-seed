@@ -57,16 +57,16 @@ invoice has a next step and a date.
    owner steps in. One message per customer covering all their invoices.
    The tone follows their history: a good payer who is a week late gets a
    lighter touch than one who is always late.
-6. **Owner's yes.** Show the list and each draft, with the customer's name,
-   total and days late. Send only what was approved. A change to a draft
-   after the yes needs a new yes.
+6. **The owner approves.** Show the list and each draft, with the customer's name,
+   total and days late. Send only what was approved. A draft
+   changed after that is approved again.
 7. **Set the next step and date** for each overdue invoice, and write down
    anything the customer said (a promised date, a reason).
 8. **Bring the hard ones to the owner** with the facts: over 30 days late
    after three reminders, a promised date missed, or a customer in trouble.
    Stopping work, charging interest, a payment plan or using a collector
    are the owner's choices
-   ([what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)).
+   ([the policy](../../POLICY.md)).
 
 ## When the steps don't fit
 
@@ -88,16 +88,13 @@ invoice has a next step and a date.
 
 **Free to do:** read what is owed and for how long, draft each reminder, record what was promised and paid.
 
-**Owner's yes first:** every invoice and every reminder before it is sent (step 6), unless a standing yes covers it; any write-off, discount or credit.
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
-- Never send an invoice or a reminder without the owner's yes, unless a
-  decision gives a standing yes for it.
 - Never chase someone who has paid, or whose complaint is unanswered.
 - Never threaten: no talk of lawyers, collectors or stopping work unless
   the owner has decided it and approved the words.
-- Never write off, discount or credit an amount without the owner's yes.
 - Never report a total you did not add up from the invoices.
 
 ## How to tell it is working

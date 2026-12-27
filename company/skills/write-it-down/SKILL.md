@@ -34,7 +34,8 @@ This page holds only what this business does its own way. Keep it that way.
 
 ## Limits
 
-- The owner says yes before a skill, a decision or the about page changes.
+- What the owner approves, such as a change to a skill, a rule or a limit:
+  [the policy](../../POLICY.md).
 - A wrong line is replaced where it stands, on every page that says it.
   Finished work notes and past decisions stay as they were.
 - A password, a key or a card number is never written here. Write where it is
@@ -44,5 +45,5 @@ This page holds only what this business does its own way. Keep it that way.
 
 ## Hands off to
 
-- A choice that is the owner's: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)
+- What the owner approves: [the policy](../../POLICY.md)
 - Where a skill sits: [find-the-right-skill](../find-the-right-skill/SKILL.md)

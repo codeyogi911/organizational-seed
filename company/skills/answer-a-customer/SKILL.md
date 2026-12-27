@@ -1,6 +1,6 @@
 ---
 name: answer-a-customer
-description: "Answers a customer who has a question or a problem with something they bought: finds the order and the history, works out what really happened, drafts one complete reply inside what the business promises, and carries out the fix after the owner's yes. Use when a customer writes, calls or messages about an order, a delivery, a fault, a return, a refund or a complaint, or when someone says 'answer this customer', 'where is my order', 'they want a refund' or 'a customer is upset'."
+description: "Answers a customer who has a question or a problem with something they bought: finds the order and the history, works out what really happened, drafts one complete reply inside what the business promises, and carries out the approved fix. Use when a customer writes, calls or messages about an order, a delivery, a fault, a return, a refund or a complaint, or when someone says 'answer this customer', 'where is my order', 'they want a refund' or 'a customer is upset'."
 metadata:
   type: skill
   date: "2026-12-07"
@@ -19,7 +19,7 @@ message has to take the first one back.
 
 - The customer gets a real answer to what they asked within the time on [what we promise](../../facts/what-we-promise.md). *(same working day)*
 - One reply settles it: they do not have to write again to get the rest. *(within a week)*
-- Nothing was offered that the business does not promise, and no money moved without the owner's yes. *(right away)*
+- Nothing was offered that the business does not promise, and any money that moved was approved. *(right away)*
 - What we said we would do was done, and the record shows it. *(by the date we gave)*
 
 **Done when** the reply is sent, every promised action is finished or has an
@@ -55,7 +55,7 @@ answer on that page, then carry on.
    it. If the customer wants more than the page allows, the answer is a kind
    no, the reason, and what we can do instead. If the page is silent or two
    lines disagree, follow the Decisions on this page; if none fits, ask the owner
-   before drafting ([what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)).
+   before drafting ([the policy](../../POLICY.md)).
 5. **Draft one complete reply.** In this order: what happened, in one or two
    plain sentences; what we are doing about it and by when; anything we need
    from them, asked once; who to reply to. Say sorry once when it was our
@@ -65,10 +65,10 @@ answer on that page, then carry on.
 6. **Check the draft against the facts.** Every date, amount, order number
    and name matches a record. Any date we do not control (a carrier, a
    supplier) is given as their estimate, not our promise.
-7. **Owner's yes: the reply.** Show the draft beside the customer's message
+7. **The owner approves the reply.** Show the draft beside the customer's message
    and the facts you found. Send only what was approved.
-8. **Owner's yes: the money.** A refund, a replacement, a credit or a
-   discount is a separate yes from the reply. State who, how much, for which
+8. **The owner approves the money.** A refund, a replacement, a credit or a
+   discount is approved apart from the reply. State who, how much, for which
    order and by which route before asking. Then do it, and check it went
    through.
 9. **Close the loop.** Record what was sent and done where customer messages
@@ -96,12 +96,10 @@ answer on that page, then carry on.
 
 **Free to do:** read the message, the order and what we promised; draft the reply; record what happened.
 
-**Owner's yes first:** sending any reply (step 7); a refund, replacement, credit or anything else that costs money (step 8). A standing yes under Decisions covers only the kind of reply it names.
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
-- Never send, refund, replace or credit without the owner's yes, unless a
-  decision gives a standing yes for exactly that.
 - Never offer a remedy that is not on "what we promise". A promise made in
   the business's name has to be kept or taken back.
 - Never invent a tracking status, a delivery date or a reason.

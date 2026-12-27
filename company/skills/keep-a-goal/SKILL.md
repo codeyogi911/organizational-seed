@@ -44,8 +44,8 @@ written on the goal, and the next step is an open task.
 3. **Read where it stands today.** That is the starting point. An aim set
    without knowing the starting point is a wish.
 4. **Agree the aim and the limits with the owner:** the number to reach,
-   by when, and what the keeper may do without asking (a budget, kinds of
-   change). Anything outside the limits still needs their yes.
+   by when, and what the keeper does on their own (a budget, kinds of
+   change). Outside those limits, [the policy](../../POLICY.md) decides.
 5. **Name one keeper and a check day.** Weekly suits most goals.
 6. **Write it down** on "the numbers we watch", or in your app's own list
    of goals.
@@ -91,7 +91,7 @@ ten things improves none of them.
 
 **Free to do:** write the goal as the owner said it, track its number, list the work under it, report where it stands.
 
-**Owner's yes first:** the aim and its limits, any change to either, and closing a goal. They are the owner's.
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
@@ -100,7 +100,7 @@ ten things improves none of them.
 - Never try several things at once. Nobody will know which one worked.
 - Never report a reading you did not take. A missed check is said as
   missed.
-- Never keep a goal nobody looks at. Close it with the owner's yes.
+- Never keep a goal nobody looks at. Ask the owner to close it.
 
 ## How to tell it is working
 
@@ -111,4 +111,4 @@ the aim over the last quarter.
 
 - The next try, as a task: [do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)
 - The weekly review reads every goal: [run-the-week](../run-the-week/SKILL.md)
-- Changing an aim or a limit: [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md)
+- What the owner approves: [the policy](../../POLICY.md)

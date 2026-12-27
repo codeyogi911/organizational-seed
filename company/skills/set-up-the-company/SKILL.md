@@ -69,12 +69,11 @@ area, and the owner has seen one real result.
    7. Is there a number you want to move this year?
    8. Who are your main suppliers, and how long do they take?
    9. What dates must never be missed: tax, licences, insurance, a lease?
-   10. What may be done without asking you, and what must always wait?
+   10. What may agents do on their own, and what do you always approve?
 6. **Write the answers where they belong:** who's who and what matters on
    `about.md`; the rest on the fact pages; the last answer on
-   [what needs the owner's yes](../../decisions/what-needs-the-owners-yes.md),
-   and a limit for one kind of work under Decisions on its skill.
-   The owner's yes covers `about.md` and the decision, since they are
+   [the policy](../../POLICY.md).
+   The owner approves `about.md` and the policy, since they are
    their own words. Read each back in one line before saving.
 7. **Put names on the map.** On
    [the map](../find-the-right-skill/references/domain-map.md), replace
@@ -82,8 +81,8 @@ area, and the owner has seen one real result.
    stays with the owner, and that is worth saying aloud.
 8. **Do one real thing now,** chosen from question 5 or 6: answer a
    waiting customer, list who owes money, check what is about to run out.
-   Follow its skill, with the owner watching, as far as the first
-   **Owner's yes**. This is what shows the setup was worth it.
+   Follow its skill, with the owner watching, as far as the first step they
+   approve. This is what shows the setup was worth it.
 9. **Turn on the first routines** with
    [keep-the-routines](../keep-the-routines/SKILL.md): sorting what comes
    in, the weekly review, and the two or three that answer questions 5
@@ -114,15 +113,13 @@ area, and the owner has seen one real result.
 
 **Free to do:** ask the setup questions, write the answers into the fact pages, draft the first routines.
 
-**Owner's yes first:** the one real piece of work in step 8, and switching on any routine that sends, pays or publishes.
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
 - Never write a guess as a fact. "Not written yet" is better than wrong.
 - Never ask the owner for something a public page already says.
 - Never ask more than ten questions in the first sitting.
-- Never switch on a routine that sends, pays or publishes without a
-  standing yes that covers it.
 - Never store a password, a key or a card number.
 
 ## How to tell it is working

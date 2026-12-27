@@ -99,7 +99,7 @@ and the owner has the short list of what needs them.
 
 **Free to do:** read what arrived, name it, hand it to the skill that fits, file what needs nothing, write the day's list.
 
-**Owner's yes first:** replying to anyone, paying anything, or deleting anything. Those belong to the skill the item is handed to.
+**The owner approves:** what [the policy](../../POLICY.md) says. Those belong to the skill the item is handed to.
 
 ### Never
 

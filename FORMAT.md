@@ -62,6 +62,7 @@ work note is its own source, so it has none.
 | Type | Holds | States | Where it lives |
 |---|---|---|---|
 | `about` | What this space is, who the owner is, what matters. One per space. | `current` | `about.md` |
+| `policy` | What an AI does on its own, and what the owner approves first. At most one per space. | `current` | `POLICY.md` |
 | `skill` | How one kind of work is done, step by step. | `draft`, `current`, `replaced` | `skills/<name>/SKILL.md` (see below) |
 | `decision` | Something the owner decided, and why. | `current`, `replaced` | `decisions/` |
 | `fact` | Something true about the world: a price, a supplier, an account. | `current`, `replaced` | `facts/` |
@@ -174,7 +175,12 @@ turns out not to matter (`closed`, with a line saying why). The
 **What steers, and what doesn't.** Work notes, lessons and facts are added
 freely by anyone working in the space, including an AI. The about page,
 skills, decisions and the instructions an AI follows (`AGENTS.md`) steer
-future work, so the owner says yes before they change.
+future work, so the owner approves each change to them.
+
+**One page for approvals.** What an AI may do on its own, and what the owner
+approves first, stands on one page, `POLICY.md`, beside `about.md`. Skills link
+to it and do not repeat it, so a changed rule is changed once. A space without
+the page follows [AGENTS.md](AGENTS.md).
 
 **What never goes in.** Passwords, keys, card numbers and other secrets.
 Name where a secret is kept, never the secret itself.

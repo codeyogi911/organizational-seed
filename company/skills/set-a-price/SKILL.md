@@ -19,7 +19,7 @@ at what the market will pay.
 ## What good looks like
 
 - Every price has a written floor under it, with each cost and where the number came from. *(before the price is used)*
-- Nothing is sold below its floor without the owner having said yes to that loss, knowing the amount. *(right away)*
+- Nothing is sold below its floor unless the owner accepted that loss, knowing the amount. *(right away)*
 - The price is the same story everywhere the business sells, or the difference has a reason. *(when the price is published)*
 - When a cost changes, the prices it touches are checked within a week. *(within a week)*
 
@@ -56,8 +56,7 @@ and it is live wherever the business sells.
    price is below the floor, say so plainly. The choices are then to lower
    a cost, sell it differently, or not sell it. Selling at a loss is a
    choice only the owner makes.
-6. **Owner's yes.** A new price, a changed price and every discount wait
-   for it.
+6. **The owner approves.** That covers a new price, a changed price and every discount.
 7. **Write it down and publish it.** Update "what we sell" with the price,
    the floor and the date. Change it everywhere it appears: the shop, the
    marketplaces, quotes in progress, ads.
@@ -91,12 +90,10 @@ A discount is a price. Test it against the floor before proposing it:
 
 **Free to do:** work out the cost, read what others charge, draft the price and its reason.
 
-**Owner's yes first:** a new price, a changed price and every discount (step 6).
+**The owner approves:** what [the policy](../../POLICY.md) says.
 
 ### Never
 
-- Never publish or quote a price, or offer a discount, without the owner's
-  yes.
 - Never leave a cost out because it is hard to find. Write it as unknown.
 - Never copy a competitor's price without checking our floor.
 - Never agree prices with a competitor.
