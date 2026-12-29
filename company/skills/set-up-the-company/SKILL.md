@@ -70,9 +70,9 @@ area, and the owner has seen one real result.
    8. Who are your main suppliers, and how long do they take?
    9. What dates must never be missed: tax, licences, insurance, a lease?
    10. What may agents do on their own, and what do you always approve?
-6. **Write the answers where they belong:** who's who and what matters on
-   `about.md`; the rest on the fact pages; the last answer on
-   [the policy](../../POLICY.md).
+6. **Write the answers where they belong:** who's who on `about.md`; what
+   matters most and the last answer on [the policy](../../POLICY.md); the
+   rest on the fact pages.
    The owner approves `about.md` and the policy, since they are
    their own words. Read each back in one line before saving.
 7. **Put names on the map.** On

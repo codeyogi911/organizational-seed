@@ -64,8 +64,10 @@ ten things improves none of them.
 3. **Write what the last try taught,** in one line, whether it worked or
    not. A try that failed and was understood is progress.
 4. **Choose the one next thing to try.** Go for the biggest gap first: the
-   place where most is being lost. Say what result would show it worked,
-   and by when.
+   place where most is being lost. Read "How we choose" on
+   [the policy](../../POLICY.md) and what was tried before. Write down what
+   result would prove the idea wrong, and by when. If a small test can settle
+   a question and the policy lets you run it, run it and do not ask.
 5. **Open a task for it** under the skill that covers that work
    ([do-a-piece-of-work](../do-a-piece-of-work/SKILL.md)), and mark it as
    belonging to this goal.
@@ -74,9 +76,9 @@ ten things improves none of them.
 
 ## When the steps don't fit
 
-- **The number has not moved for three checks.** The tries are too small
-  or aimed at the wrong place. Step back: where exactly is it being lost?
-  Bring the owner a different approach, not a fourth small try.
+- **Two tries in a row did not work.** Write down what both took for
+  granted, and make the next try a test of that. If a third fails too, bring
+  the owner a different approach, not a fourth small try.
 - **The number moved but nothing was tried.** Something outside did it.
   Find out what before taking credit or blame.
 - **The number can be improved in a way that hurts the business** (faster
@@ -84,8 +86,8 @@ ten things improves none of them.
   second number that guards against it.
 - **The aim is reached.** Tell the owner. They may raise it, keep it as a
   floor that is still checked, or close the goal.
-- **Two goals pull against each other.** The order on "what matters most"
-  on the about page decides. If it does not, ask the owner.
+- **Two goals pull against each other.** The order under "How we choose" on
+  [the policy](../../POLICY.md) decides. If it does not, ask the owner.
 
 ## Boundaries
 
