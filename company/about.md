@@ -23,11 +23,6 @@ Not written yet. One line for each person or AI agent and what they look
 after. The owner is the person who approves money, promises and changes in how work
 is done.
 
-## What matters most
-
-Not written yet. Three lines at most, in order. When two of them pull apart,
-the higher line wins.
-
 ## What never changes
 
 These hold in every skill, whoever does the work.

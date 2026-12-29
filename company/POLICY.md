@@ -4,16 +4,24 @@ type: policy
 date: 2026-12-27
 source: company template
 state: current
-description: "The one page that says what an agent does here on its own, and what the owner approves first. Look up your kind of work before you send, spend, publish, delete or change something people outside will see."
+description: "The one page that says how the owner chooses, what an agent does here on its own, and what the owner approves first. Look up your kind of work before you send, spend, publish, delete or change something people outside will see."
 ---
 
-# Policy: what you do on your own, and what the owner approves
+# Policy: how we choose, and what the owner approves
+
+## How we choose
+
+Not written yet. What matters most here, in the owner's words: three lines at
+most, in order, each with when to use it. When two of them pull apart, the
+higher line wins.
+
+## What needs approval
 
 This is the only page that sets approvals. Skills say how the work is done and
 link here. If one of them says something different about approval, this page
 wins, and you fix that skill.
 
-## How to use it
+### How to use it
 
 1. Find your kind of work below. **On your own** means do it and report it.
    **The owner approves** means get their word for that exact thing first.
@@ -28,7 +36,7 @@ wins, and you fix that skill.
    with everything that does not depend on the answer. In a run with nobody
    there, leave that step undone and say so in the report.
 
-## By kind of work
+### By kind of work
 
 | Kind of work | On your own | The owner approves |
 |---|---|---|

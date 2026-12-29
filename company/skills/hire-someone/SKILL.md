@@ -30,7 +30,7 @@ first-week plan is written; or the owner has decided not to hire.
 
 - [How people are paid](../../facts/how-people-are-paid.md).
 - [How we sound](../../facts/how-we-sound.md).
-- About this company: who's who, and what matters most.
+- About this company: who's who. What matters most is on the policy.
 
 ## Steps
 
