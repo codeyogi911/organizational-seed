@@ -1,5 +1,9 @@
 # The open format
 
+> **This repository is archived.** The company template and skills now live in [Mainmind](https://mainmind.app/). [Read the current knowledge guide](https://mainmind.app/docs/knowledge-format) to see how spaces, skills, and records work today.
+>
+> The files below remain available under Apache 2.0 as a standalone example. You can still copy them and use them locally.
+
 Keep what you know about something you run (a business, a job hunt, a
 project) as a folder of plain text pages that gets more useful every time you
 work. Five rules and one page format, readable by you and by any AI app. No
